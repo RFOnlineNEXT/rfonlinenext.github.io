@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 119
 
 **Need EXP**: 6662309138907
+
 **Death Penalty Recovery**: 100%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **5** | 
   | Critical Hit Rate | + **6** | 
   | Crit Res | + **5** | 
-  | Debuff Hit Rate | **0.28** % | 
-  | Debuff Resistance | **0.26** % | 
+  | Debuff Hit Rate | + **0.28** % | 
+  | Debuff Resistance | + **0.26** % | 
 
 ## Level gives access to: 
 

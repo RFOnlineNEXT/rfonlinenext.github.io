@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 10
 
 **Need EXP**: 439
+
 **Death Penalty Recovery**: 10%
 
 ## Add stats by level up
@@ -25,8 +26,8 @@ classes: wide
   | ACC | + **2** | 
   | Evasion | + **2** | 
   | Crit Res | + **2** | 
-  | Debuff Hit Rate | **0.3** % | 
-  | Debuff Resistance | **0.3** % | 
+  | Debuff Hit Rate | + **0.3** % | 
+  | Debuff Resistance | + **0.3** % | 
 
 ## Level gives access to: 
 

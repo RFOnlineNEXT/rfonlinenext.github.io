@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 69
 
 **Need EXP**: 4924100584
+
 **Death Penalty Recovery**: 58%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **5** | 
   | Critical Hit Rate | + **2** | 
   | Crit Res | + **2** | 
-  | Debuff Hit Rate | **0.2** % | 
-  | Debuff Resistance | **0.2** % | 
+  | Debuff Hit Rate | + **0.2** % | 
+  | Debuff Resistance | + **0.2** % | 
 
 ## Level gives access to: 
 

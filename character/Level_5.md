@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 5
 
 **Need EXP**: 67
+
 **Death Penalty Recovery**: 10%
 
 ## Add stats by level up
@@ -23,8 +24,8 @@ classes: wide
   | ACC | + **1** | 
   | Critical Hit Rate | + **2** | 
   | Crit Res | + **1** | 
-  | Debuff Hit Rate | **0.22** % | 
-  | Debuff Resistance | **0.22** % | 
+  | Debuff Hit Rate | + **0.22** % | 
+  | Debuff Resistance | + **0.22** % | 
 
 ## Level gives access to: 
 

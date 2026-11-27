@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 101
 
 **Need EXP**: 1198274859729
+
 **Death Penalty Recovery**: 100%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **2** | 
   | Critical Hit Rate | + **2** | 
   | Crit Res | + **3** | 
-  | Debuff Hit Rate | **0.23** % | 
-  | Debuff Resistance | **0.26** % | 
+  | Debuff Hit Rate | + **0.23** % | 
+  | Debuff Resistance | + **0.26** % | 
 
 ## Level gives access to: 
 

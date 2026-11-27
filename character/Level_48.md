@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 48
 
 **Need EXP**: 27149225
+
 **Death Penalty Recovery**: 28%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **2** | 
   | Critical Hit Rate | + **1** | 
   | Crit Res | + **2** | 
-  | Debuff Hit Rate | **0.21** % | 
-  | Debuff Resistance | **0.21** % | 
+  | Debuff Hit Rate | + **0.21** % | 
+  | Debuff Resistance | + **0.21** % | 
 
 ## Level gives access to: 
 

@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 89
 
 **Need EXP**: 253798422410
+
 **Death Penalty Recovery**: 88%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **3** | 
   | Critical Hit Rate | + **2** | 
   | Crit Res | + **2** | 
-  | Debuff Hit Rate | **0.2** % | 
-  | Debuff Resistance | **0.24** % | 
+  | Debuff Hit Rate | + **0.2** % | 
+  | Debuff Resistance | + **0.24** % | 
 
 ## Level gives access to: 
 

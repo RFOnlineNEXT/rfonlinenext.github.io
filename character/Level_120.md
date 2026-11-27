@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 120
 
 **Need EXP**: 7328540052797
+
 **Death Penalty Recovery**: 100%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **8** | 
   | Critical Hit Rate | + **9** | 
   | Crit Res | + **8** | 
-  | Debuff Hit Rate | **0.37** % | 
-  | Debuff Resistance | **0.37** % | 
+  | Debuff Hit Rate | + **0.37** % | 
+  | Debuff Resistance | + **0.37** % | 
 
 ## Level gives access to: 
 

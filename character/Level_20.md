@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 20
 
 **Need EXP**: 11340
+
 **Death Penalty Recovery**: 10%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **2** | 
   | Critical Hit Rate | + **1** | 
   | Crit Res | + **2** | 
-  | Debuff Hit Rate | **0.3** % | 
-  | Debuff Resistance | **0.3** % | 
+  | Debuff Hit Rate | + **0.3** % | 
+  | Debuff Resistance | + **0.3** % | 
 
 ## Level gives access to: 
 

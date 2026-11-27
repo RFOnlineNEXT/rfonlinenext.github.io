@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 105
 
 **Need EXP**: 1754394222127
+
 **Death Penalty Recovery**: 100%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **8** | 
   | Critical Hit Rate | + **8** | 
   | Crit Res | + **7** | 
-  | Debuff Hit Rate | **0.34** % | 
-  | Debuff Resistance | **0.33** % | 
+  | Debuff Hit Rate | + **0.34** % | 
+  | Debuff Resistance | + **0.33** % | 
 
 ## Level gives access to: 
 

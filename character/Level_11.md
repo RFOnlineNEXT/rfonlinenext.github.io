@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 11
 
 **Need EXP**: 627
+
 **Death Penalty Recovery**: 10%
 
 ## Add stats by level up
@@ -21,8 +22,8 @@ classes: wide
   | Max HP | + **63** | 
   | Max FP | + **3** | 
   | ACC | + **1** | 
-  | Debuff Hit Rate | **0.21** % | 
-  | Debuff Resistance | **0.21** % | 
+  | Debuff Hit Rate | + **0.21** % | 
+  | Debuff Resistance | + **0.21** % | 
 
 ## Level gives access to: 
 

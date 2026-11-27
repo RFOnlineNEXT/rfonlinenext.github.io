@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 53
 
 **Need EXP**: 146015046
+
 **Death Penalty Recovery**: 34%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **1** | 
   | Critical Hit Rate | + **2** | 
   | Crit Res | + **1** | 
-  | Debuff Hit Rate | **0.2** % | 
-  | Debuff Resistance | **0.2** % | 
+  | Debuff Hit Rate | + **0.2** % | 
+  | Debuff Resistance | + **0.2** % | 
 
 ## Level gives access to: 
 

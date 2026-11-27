@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 70
 
 **Need EXP**: 5514992654
+
 **Death Penalty Recovery**: 60%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **7** | 
   | Critical Hit Rate | + **4** | 
   | Crit Res | + **5** | 
-  | Debuff Hit Rate | **0.3** % | 
-  | Debuff Resistance | **0.3** % | 
+  | Debuff Hit Rate | + **0.3** % | 
+  | Debuff Resistance | + **0.3** % | 
 
 ## Level gives access to: 
 

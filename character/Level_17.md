@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 17
 
 **Need EXP**: 4610
+
 **Death Penalty Recovery**: 10%
 
 ## Add stats by level up
@@ -21,8 +22,8 @@ classes: wide
   | Max HP | + **66** | 
   | Max FP | + **3** | 
   | ACC | + **1** | 
-  | Debuff Hit Rate | **0.22** % | 
-  | Debuff Resistance | **0.22** % | 
+  | Debuff Hit Rate | + **0.22** % | 
+  | Debuff Resistance | + **0.22** % | 
 
 ## Level gives access to: 
 

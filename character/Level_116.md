@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 116
 
 **Need EXP**: 5005491464244
+
 **Death Penalty Recovery**: 100%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **5** | 
   | Critical Hit Rate | + **4** | 
   | Crit Res | + **4** | 
-  | Debuff Hit Rate | **0.27** % | 
-  | Debuff Resistance | **0.25** % | 
+  | Debuff Hit Rate | + **0.27** % | 
+  | Debuff Resistance | + **0.25** % | 
 
 ## Level gives access to: 
 

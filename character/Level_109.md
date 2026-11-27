@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 109
 
 **Need EXP**: 2568608580613
+
 **Death Penalty Recovery**: 100%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **3** | 
   | Critical Hit Rate | + **4** | 
   | Crit Res | + **3** | 
-  | Debuff Hit Rate | **0.28** % | 
-  | Debuff Resistance | **0.24** % | 
+  | Debuff Hit Rate | + **0.28** % | 
+  | Debuff Resistance | + **0.24** % | 
 
 ## Level gives access to: 
 

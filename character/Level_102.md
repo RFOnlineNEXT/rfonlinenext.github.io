@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 102
 
 **Need EXP**: 1318102345701
+
 **Death Penalty Recovery**: 100%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **2** | 
   | Critical Hit Rate | + **3** | 
   | Crit Res | + **2** | 
-  | Debuff Hit Rate | **0.27** % | 
-  | Debuff Resistance | **0.23** % | 
+  | Debuff Hit Rate | + **0.27** % | 
+  | Debuff Resistance | + **0.23** % | 
 
 ## Level gives access to: 
 

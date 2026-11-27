@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 6
 
 **Need EXP**: 99
+
 **Death Penalty Recovery**: 10%
 
 ## Add stats by level up
@@ -25,8 +26,8 @@ classes: wide
   | Evasion | + **1** | 
   | Critical Hit Rate | + **1** | 
   | Crit Res | + **1** | 
-  | Debuff Hit Rate | **0.21** % | 
-  | Debuff Resistance | **0.21** % | 
+  | Debuff Hit Rate | + **0.21** % | 
+  | Debuff Resistance | + **0.21** % | 
 
 ## Level gives access to: 
 

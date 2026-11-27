@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 99
 
 **Need EXP**: 1018075496797
+
 **Death Penalty Recovery**: 100%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **5** | 
   | Critical Hit Rate | + **2** | 
   | Crit Res | + **2** | 
-  | Debuff Hit Rate | **0.25** % | 
-  | Debuff Resistance | **0.2** % | 
+  | Debuff Hit Rate | + **0.25** % | 
+  | Debuff Resistance | + **0.2** % | 
 
 ## Level gives access to: 
 

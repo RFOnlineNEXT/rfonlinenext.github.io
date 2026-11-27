@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 42
 
 **Need EXP**: 3089065
+
 **Death Penalty Recovery**: 22%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **1** | 
   | Critical Hit Rate | + **1** | 
   | Crit Res | + **1** | 
-  | Debuff Hit Rate | **0.21** % | 
-  | Debuff Resistance | **0.21** % | 
+  | Debuff Hit Rate | + **0.21** % | 
+  | Debuff Resistance | + **0.21** % | 
 
 ## Level gives access to: 
 

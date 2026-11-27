@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 29
 
 **Need EXP**: 111968
+
 **Death Penalty Recovery**: 10%
 
 ## Add stats by level up
@@ -22,8 +23,8 @@ classes: wide
   | Max FP | + **3** | 
   | ACC | + **1** | 
   | Evasion | + **1** | 
-  | Debuff Hit Rate | **0.2** % | 
-  | Debuff Resistance | **0.2** % | 
+  | Debuff Hit Rate | + **0.2** % | 
+  | Debuff Resistance | + **0.2** % | 
 
 ## Level gives access to: 
 

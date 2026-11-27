@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 85
 
 **Need EXP**: 61588105126
+
 **Death Penalty Recovery**: 82%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **4** | 
   | Critical Hit Rate | + **4** | 
   | Crit Res | + **3** | 
-  | Debuff Hit Rate | **0.22** % | 
-  | Debuff Resistance | **0.22** % | 
+  | Debuff Hit Rate | + **0.22** % | 
+  | Debuff Resistance | + **0.22** % | 
 
 ## Level gives access to: 
 

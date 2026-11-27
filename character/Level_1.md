@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 1
 
 **Need EXP**: 0
+
 **Death Penalty Recovery**: 10%
 
 ## Add stats by level up

@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 84
 
 **Need EXP**: 45620818612
+
 **Death Penalty Recovery**: 81%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **1** | 
   | Critical Hit Rate | + **1** | 
   | Crit Res | + **1** | 
-  | Debuff Hit Rate | **0.22** % | 
-  | Debuff Resistance | **0.2** % | 
+  | Debuff Hit Rate | + **0.22** % | 
+  | Debuff Resistance | + **0.2** % | 
 
 ## Level gives access to: 
 

@@ -12,6 +12,7 @@ classes: wide
 ## Character Level 35
 
 **Need EXP**: 407022
+
 **Death Penalty Recovery**: 15%
 
 ## Add stats by level up
@@ -26,8 +27,8 @@ classes: wide
   | Evasion | + **2** | 
   | Critical Hit Rate | + **2** | 
   | Crit Res | + **3** | 
-  | Debuff Hit Rate | **0.22** % | 
-  | Debuff Resistance | **0.22** % | 
+  | Debuff Hit Rate | + **0.22** % | 
+  | Debuff Resistance | + **0.22** % | 
 
 ## Level gives access to: 
 
