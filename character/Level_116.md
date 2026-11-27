@@ -1,0 +1,34 @@
+---
+title: "Character Level 116"
+permalink: /character/Level_116/
+excerpt: "RF ONLINE NEXT Character Level 116"
+ref: "Level_116.md"
+last_modified_at: 2026-11-27
+locale: en
+toc: true
+classes: wide
+---
+
+## Character Level 116
+
+**Need EXP**: 5005491464244
+**Death Penalty Recovery**: 100%
+
+## Add stats by level up
+
+  |  Stat |  Value  |
+  |:------|:--------|
+  | ATK | ** +9** | 
+  | DEF | ** +9** | 
+  | Max HP | ** +916** | 
+  | Max FP | ** +48** | 
+  | ACC | ** +5** | 
+  | Evasion | ** +5** | 
+  | Critical Hit Rate | ** +4** | 
+  | Crit Res | ** +4** | 
+  | Debuff Hit Rate | **0.27** % | 
+  | Debuff Resistance | **0.25** % | 
+
+## Level gives access to: 
+
+TBD List

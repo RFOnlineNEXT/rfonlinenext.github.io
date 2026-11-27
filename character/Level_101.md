@@ -1,0 +1,34 @@
+---
+title: "Character Level 101"
+permalink: /character/Level_101/
+excerpt: "RF ONLINE NEXT Character Level 101"
+ref: "Level_101.md"
+last_modified_at: 2026-11-27
+locale: en
+toc: true
+classes: wide
+---
+
+## Character Level 101
+
+**Need EXP**: 1198274859729
+**Death Penalty Recovery**: 100%
+
+## Add stats by level up
+
+  |  Stat |  Value  |
+  |:------|:--------|
+  | ATK | ** +3** | 
+  | DEF | ** +3** | 
+  | Max HP | ** +347** | 
+  | Max FP | ** +22** | 
+  | ACC | ** +2** | 
+  | Evasion | ** +2** | 
+  | Critical Hit Rate | ** +2** | 
+  | Crit Res | ** +3** | 
+  | Debuff Hit Rate | **0.23** % | 
+  | Debuff Resistance | **0.26** % | 
+
+## Level gives access to: 
+
+TBD List

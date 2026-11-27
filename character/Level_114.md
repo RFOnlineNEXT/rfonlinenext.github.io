@@ -1,0 +1,34 @@
+---
+title: "Character Level 114"
+permalink: /character/Level_114/
+excerpt: "RF ONLINE NEXT Character Level 114"
+ref: "Level_114.md"
+last_modified_at: 2026-11-27
+locale: en
+toc: true
+classes: wide
+---
+
+## Character Level 114
+
+**Need EXP**: 4136769805161
+**Death Penalty Recovery**: 100%
+
+## Add stats by level up
+
+  |  Stat |  Value  |
+  |:------|:--------|
+  | ATK | ** +8** | 
+  | DEF | ** +8** | 
+  | Max HP | ** +836** | 
+  | Max FP | ** +40** | 
+  | ACC | ** +5** | 
+  | Evasion | ** +4** | 
+  | Critical Hit Rate | ** +4** | 
+  | Crit Res | ** +5** | 
+  | Debuff Hit Rate | **0.25** % | 
+  | Debuff Resistance | **0.26** % | 
+
+## Level gives access to: 
+
+TBD List

@@ -1,0 +1,34 @@
+---
+title: "Character Level 59"
+permalink: /character/Level_59/
+excerpt: "RF ONLINE NEXT Character Level 59"
+ref: "Level_59.md"
+last_modified_at: 2026-11-27
+locale: en
+toc: true
+classes: wide
+---
+
+## Character Level 59
+
+**Need EXP**: 593442522
+**Death Penalty Recovery**: 43%
+
+## Add stats by level up
+
+  |  Stat |  Value  |
+  |:------|:--------|
+  | ATK | ** +3** | 
+  | DEF | ** +3** | 
+  | Max HP | ** +282** | 
+  | Max FP | ** +14** | 
+  | ACC | ** +2** | 
+  | Evasion | ** +3** | 
+  | Critical Hit Rate | ** +2** | 
+  | Crit Res | ** +2** | 
+  | Debuff Hit Rate | **0.2** % | 
+  | Debuff Resistance | **0.2** % | 
+
+## Level gives access to: 
+
+TBD List

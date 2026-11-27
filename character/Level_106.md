@@ -1,0 +1,34 @@
+---
+title: "Character Level 106"
+permalink: /character/Level_106/
+excerpt: "RF ONLINE NEXT Character Level 106"
+ref: "Level_106.md"
+last_modified_at: 2026-11-27
+locale: en
+toc: true
+classes: wide
+---
+
+## Character Level 106
+
+**Need EXP**: 1929833644339
+**Death Penalty Recovery**: 100%
+
+## Add stats by level up
+
+  |  Stat |  Value  |
+  |:------|:--------|
+  | ATK | ** +5** | 
+  | DEF | ** +5** | 
+  | Max HP | ** +523** | 
+  | Max FP | ** +24** | 
+  | ACC | ** +2** | 
+  | Evasion | ** +3** | 
+  | Critical Hit Rate | ** +3** | 
+  | Crit Res | ** +3** | 
+  | Debuff Hit Rate | **0.26** % | 
+  | Debuff Resistance | **0.25** % | 
+
+## Level gives access to: 
+
+TBD List

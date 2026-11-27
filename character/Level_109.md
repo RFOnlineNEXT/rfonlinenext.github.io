@@ -1,0 +1,34 @@
+---
+title: "Character Level 109"
+permalink: /character/Level_109/
+excerpt: "RF ONLINE NEXT Character Level 109"
+ref: "Level_109.md"
+last_modified_at: 2026-11-27
+locale: en
+toc: true
+classes: wide
+---
+
+## Character Level 109
+
+**Need EXP**: 2568608580613
+**Death Penalty Recovery**: 100%
+
+## Add stats by level up
+
+  |  Stat |  Value  |
+  |:------|:--------|
+  | ATK | ** +6** | 
+  | DEF | ** +5** | 
+  | Max HP | ** +647** | 
+  | Max FP | ** +32** | 
+  | ACC | ** +4** | 
+  | Evasion | ** +3** | 
+  | Critical Hit Rate | ** +4** | 
+  | Crit Res | ** +3** | 
+  | Debuff Hit Rate | **0.28** % | 
+  | Debuff Resistance | **0.24** % | 
+
+## Level gives access to: 
+
+TBD List

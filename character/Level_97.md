@@ -1,0 +1,34 @@
+---
+title: "Character Level 97"
+permalink: /character/Level_97/
+excerpt: "RF ONLINE NEXT Character Level 97"
+ref: "Level_97.md"
+last_modified_at: 2026-11-27
+locale: en
+toc: true
+classes: wide
+---
+
+## Character Level 97
+
+**Need EXP**: 864827978932
+**Death Penalty Recovery**: 100%
+
+## Add stats by level up
+
+  |  Stat |  Value  |
+  |:------|:--------|
+  | ATK | ** +2** | 
+  | DEF | ** +2** | 
+  | Max HP | ** +308** | 
+  | Max FP | ** +14** | 
+  | ACC | ** +2** | 
+  | Evasion | ** +3** | 
+  | Critical Hit Rate | ** +4** | 
+  | Crit Res | ** +3** | 
+  | Debuff Hit Rate | **0.27** % | 
+  | Debuff Resistance | **0.24** % | 
+
+## Level gives access to: 
+
+TBD List
