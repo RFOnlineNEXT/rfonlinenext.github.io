@@ -18,8 +18,8 @@ classes: wide
 
   |  Stat |  Value  |
   |:------|:--------|
-  | ACC | ** +1** | 
-  | Critical Hit Rate | ** +1** | 
+  | ACC | + **1** | 
+  | Critical Hit Rate | + **1** | 
 
 ## Level gives access to: 
 

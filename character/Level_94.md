@@ -18,14 +18,14 @@ classes: wide
 
   |  Stat |  Value  |
   |:------|:--------|
-  | ATK | ** +3** | 
-  | DEF | ** +2** | 
-  | Max HP | ** +265** | 
-  | Max FP | ** +12** | 
-  | ACC | ** +3** | 
-  | Evasion | ** +3** | 
-  | Critical Hit Rate | ** +2** | 
-  | Crit Res | ** +3** | 
+  | ATK | + **3** | 
+  | DEF | + **2** | 
+  | Max HP | + **265** | 
+  | Max FP | + **12** | 
+  | ACC | + **3** | 
+  | Evasion | + **3** | 
+  | Critical Hit Rate | + **2** | 
+  | Crit Res | + **3** | 
   | Debuff Hit Rate | **0.24** % | 
   | Debuff Resistance | **0.24** % | 
 

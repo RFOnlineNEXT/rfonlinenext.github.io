@@ -18,10 +18,10 @@ classes: wide
 
   |  Stat |  Value  |
   |:------|:--------|
-  | Max HP | ** +66** | 
-  | Max FP | ** +3** | 
-  | ACC | ** +1** | 
-  | Crit Res | ** +1** | 
+  | Max HP | + **66** | 
+  | Max FP | + **3** | 
+  | ACC | + **1** | 
+  | Crit Res | + **1** | 
   | Debuff Hit Rate | **0.22** % | 
   | Debuff Resistance | **0.22** % | 
 

@@ -18,11 +18,11 @@ classes: wide
 
   |  Stat |  Value  |
   |:------|:--------|
-  | Max HP | ** +60** | 
-  | Max FP | ** +3** | 
-  | ACC | ** +1** | 
-  | Evasion | ** +1** | 
-  | Critical Hit Rate | ** +1** | 
+  | Max HP | + **60** | 
+  | Max FP | + **3** | 
+  | ACC | + **1** | 
+  | Evasion | + **1** | 
+  | Critical Hit Rate | + **1** | 
   | Debuff Hit Rate | **0.2** % | 
   | Debuff Resistance | **0.2** % | 
 
