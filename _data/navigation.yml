@@ -12,6 +12,8 @@ docs:
     children:
     - title: "Biosuits"
       url: /biosuits/
+    - title: "Character"
+      url: /character/
     - title: "Sacred Weapons"
       url: /sacredweapons/
     - title: "Factions"
