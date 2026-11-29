@@ -35,7 +35,7 @@ classes: wide
   | Debuff Resistance | + **0.26** % | 
 
 
-## Total stats - level **1 - 101**
+## Add Total stats (Level **1 - 101**)
 
   |  Stat |  Total Value  |
   |:------|:--------|
