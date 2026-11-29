@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 65
 
-**Need EXP (total)**: 1953640885
+**Need EXP (total)**: 1,953,640,885
 
-**EXP to level up**: 403132246
+**EXP to level up**: 403,132,246
 
 **Death Penalty Recovery**: 52%
 

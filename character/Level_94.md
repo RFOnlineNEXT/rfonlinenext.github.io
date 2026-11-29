@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 94
 
-**Need EXP (total)**: 632406092001
+**Need EXP (total)**: 632,406,092,001
 
-**EXP to level up**: 72754683150
+**EXP to level up**: 72,754,683,150
 
 **Death Penalty Recovery**: 96%
 

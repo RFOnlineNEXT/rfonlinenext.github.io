@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 49
 
-**Need EXP (total)**: 38008915
+**Need EXP (total)**: 38,008,915
 
-**EXP to level up**: 10859690
+**EXP to level up**: 10,859,690
 
 **Death Penalty Recovery**: 29%
 

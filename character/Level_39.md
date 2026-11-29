@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 39
 
-**Need EXP (total)**: 1094210
+**Need EXP (total)**: 1,094,210
 
-**EXP to level up**: 318174
+**EXP to level up**: 318,174
 
 **Death Penalty Recovery**: 19%
 

@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 61
 
-**Need EXP (total)**: 854557231
+**Need EXP (total)**: 854,557,231
 
-**EXP to level up**: 142426205
+**EXP to level up**: 142,426,205
 
 **Death Penalty Recovery**: 46%
 

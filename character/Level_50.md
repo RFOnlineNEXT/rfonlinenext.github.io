@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 50
 
-**Need EXP (total)**: 53212481
+**Need EXP (total)**: 53,212,481
 
-**EXP to level up**: 15203566
+**EXP to level up**: 15,203,566
 
 **Death Penalty Recovery**: 30%
 

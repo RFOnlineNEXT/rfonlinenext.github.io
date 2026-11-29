@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 83
 
-**Need EXP (total)**: 33793198972
+**Need EXP (total)**: 33,793,198,972
 
-**EXP to level up**: 5864935358
+**EXP to level up**: 5,864,935,358
 
 **Death Penalty Recovery**: 79%
 

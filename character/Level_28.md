@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 28
 
-**Need EXP (total)**: 89575
+**Need EXP (total)**: 89,575
 
-**EXP to level up**: 18483
+**EXP to level up**: 18,483
 
 **Death Penalty Recovery**: 10%
 

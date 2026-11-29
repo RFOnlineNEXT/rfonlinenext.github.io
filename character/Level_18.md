@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 18
 
-**Need EXP (total)**: 6269
+**Need EXP (total)**: 6,269
 
-**EXP to level up**: 1659
+**EXP to level up**: 1,659
 
 **Death Penalty Recovery**: 10%
 

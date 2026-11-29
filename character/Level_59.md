@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 59
 
-**Need EXP (total)**: 593442522
+**Need EXP (total)**: 593,442,522
 
-**EXP to level up**: 98907087
+**EXP to level up**: 98,907,087
 
 **Death Penalty Recovery**: 43%
 

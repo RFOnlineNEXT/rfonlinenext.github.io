@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 22
 
-**Need EXP (total)**: 19908
+**Need EXP (total)**: 19,908
 
-**EXP to level up**: 4826
+**EXP to level up**: 4,826
 
 **Death Penalty Recovery**: 10%
 

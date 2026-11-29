@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 111
 
-**Need EXP (total)**: 3108016382541
+**Need EXP (total)**: 3,108,016,382,541
 
-**EXP to level up**: 282546943867
+**EXP to level up**: 282,546,943,867
 
 **Death Penalty Recovery**: 100%
 

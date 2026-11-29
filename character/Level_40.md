@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 40
 
-**Need EXP (total)**: 1542836
+**Need EXP (total)**: 1,542,836
 
-**EXP to level up**: 448626
+**EXP to level up**: 448,626
 
 **Death Penalty Recovery**: 20%
 

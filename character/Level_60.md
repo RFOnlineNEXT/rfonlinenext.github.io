@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 60
 
-**Need EXP (total)**: 712131026
+**Need EXP (total)**: 712,131,026
 
-**EXP to level up**: 118688504
+**EXP to level up**: 118,688,504
 
 **Death Penalty Recovery**: 45%
 

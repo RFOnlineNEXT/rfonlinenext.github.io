@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 113
 
-**Need EXP (total)**: 3760699822874
+**Need EXP (total)**: 3,760,699,822,874
 
-**EXP to level up**: 341881802079
+**EXP to level up**: 341,881,802,079
 
 **Death Penalty Recovery**: 100%
 

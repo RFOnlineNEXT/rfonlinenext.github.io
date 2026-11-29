@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 44
 
-**Need EXP (total)**: 6361001
+**Need EXP (total)**: 6,361,001
 
-**EXP to level up**: 1943639
+**EXP to level up**: 1,943,639
 
 **Death Penalty Recovery**: 24%
 

@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 116
 
-**Need EXP (total)**: 5005491464244
+**Need EXP (total)**: 5,005,491,464,244
 
-**EXP to level up**: 455044678567
+**EXP to level up**: 455,044,678,567
 
 **Death Penalty Recovery**: 100%
 

@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 63
 
-**Need EXP (total)**: 1230562412
+**Need EXP (total)**: 1,230,562,412
 
-**EXP to level up**: 205093735
+**EXP to level up**: 205,093,735
 
 **Death Penalty Recovery**: 49%
 

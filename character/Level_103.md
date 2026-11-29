@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 103
 
-**Need EXP (total)**: 1449912580271
+**Need EXP (total)**: 1,449,912,580,271
 
-**EXP to level up**: 131810234570
+**EXP to level up**: 131,810,234,570
 
 **Death Penalty Recovery**: 100%
 

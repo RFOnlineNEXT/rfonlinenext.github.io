@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 120
 
-**Need EXP (total)**: 7328540052797
+**Need EXP (total)**: 7,328,540,052,797
 
-**EXP to level up**: 666230913890
+**EXP to level up**: 666,230,913,890
 
 **Death Penalty Recovery**: 100%
 

@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 87
 
-**Need EXP (total)**: 120712686046
+**Need EXP (total)**: 120,712,686,046
 
-**EXP to level up**: 34489338870
+**EXP to level up**: 34,489,338,870
 
 **Death Penalty Recovery**: 85%
 

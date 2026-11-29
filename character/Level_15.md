@@ -11,7 +11,7 @@ classes: wide
 
 ## Character Level 15
 
-**Need EXP (total)**: 2439
+**Need EXP (total)**: 2,439
 
 **EXP to level up**: 684
 

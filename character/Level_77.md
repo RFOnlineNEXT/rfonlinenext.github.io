@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 77
 
-**Need EXP (total)**: 12853776146
+**Need EXP (total)**: 12,853,776,146
 
-**EXP to level up**: 1676579497
+**EXP to level up**: 1,676,579,497
 
 **Death Penalty Recovery**: 70%
 

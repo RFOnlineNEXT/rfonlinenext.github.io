@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 96
 
-**Need EXP (total)**: 786207253575
+**Need EXP (total)**: 786,207,253,575
 
-**EXP to level up**: 77912430534
+**EXP to level up**: 77,912,430,534
 
 **Death Penalty Recovery**: 99%
 

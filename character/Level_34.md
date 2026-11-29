@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 34
 
-**Need EXP (total)**: 328244
+**Need EXP (total)**: 328,244
 
-**EXP to level up**: 63531
+**EXP to level up**: 63,531
 
 **Death Penalty Recovery**: 14%
 

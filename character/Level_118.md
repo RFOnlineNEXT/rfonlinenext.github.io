@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 118
 
-**Need EXP (total)**: 6056644671734
+**Need EXP (total)**: 6,056,644,671,734
 
-**EXP to level up**: 550604061066
+**EXP to level up**: 550,604,061,066
 
 **Death Penalty Recovery**: 100%
 

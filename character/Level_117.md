@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 117
 
-**Need EXP (total)**: 5506040610668
+**Need EXP (total)**: 5,506,040,610,668
 
-**EXP to level up**: 500549146424
+**EXP to level up**: 500,549,146,424
 
 **Death Penalty Recovery**: 100%
 

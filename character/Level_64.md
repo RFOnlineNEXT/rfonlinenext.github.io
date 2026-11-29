@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 64
 
-**Need EXP (total)**: 1550508639
+**Need EXP (total)**: 1,550,508,639
 
-**EXP to level up**: 319946227
+**EXP to level up**: 319,946,227
 
 **Death Penalty Recovery**: 51%
 

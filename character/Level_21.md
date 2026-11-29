@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 21
 
-**Need EXP (total)**: 15082
+**Need EXP (total)**: 15,082
 
-**EXP to level up**: 3742
+**EXP to level up**: 3,742
 
 **Death Penalty Recovery**: 10%
 

@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 19
 
-**Need EXP (total)**: 8463
+**Need EXP (total)**: 8,463
 
-**EXP to level up**: 2194
+**EXP to level up**: 2,194
 
 **Death Penalty Recovery**: 10%
 

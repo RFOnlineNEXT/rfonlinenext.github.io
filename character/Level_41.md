@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 41
 
-**Need EXP (total)**: 2175398
+**Need EXP (total)**: 2,175,398
 
-**EXP to level up**: 632562
+**EXP to level up**: 632,562
 
 **Death Penalty Recovery**: 21%
 

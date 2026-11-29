@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 92
 
-**Need EXP (total)**: 490922288466
+**Need EXP (total)**: 490,922,288,466
 
-**EXP to level up**: 64033341973
+**EXP to level up**: 64,033,341,973
 
 **Death Penalty Recovery**: 93%
 

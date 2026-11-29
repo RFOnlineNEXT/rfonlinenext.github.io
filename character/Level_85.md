@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 85
 
-**Need EXP (total)**: 61588105126
+**Need EXP (total)**: 61,588,105,126
 
-**EXP to level up**: 15967286514
+**EXP to level up**: 15,967,286,514
 
 **Death Penalty Recovery**: 82%
 

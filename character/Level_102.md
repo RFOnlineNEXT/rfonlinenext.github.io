@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 102
 
-**Need EXP (total)**: 1318102345701
+**Need EXP (total)**: 1,318,102,345,701
 
-**EXP to level up**: 119827485972
+**EXP to level up**: 119,827,485,972
 
 **Death Penalty Recovery**: 100%
 

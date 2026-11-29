@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 57
 
-**Need EXP (total)**: 412112863
+**Need EXP (total)**: 412,112,863
 
-**EXP to level up**: 68685477
+**EXP to level up**: 68,685,477
 
 **Death Penalty Recovery**: 40%
 

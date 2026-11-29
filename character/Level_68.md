@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 68
 
-**Need EXP (total)**: 3908016337
+**Need EXP (total)**: 3,908,016,337
 
-**EXP to level up**: 806416069
+**EXP to level up**: 806,416,069
 
 **Death Penalty Recovery**: 57%
 

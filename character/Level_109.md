@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 109
 
-**Need EXP (total)**: 2568608580613
+**Need EXP (total)**: 2,568,608,580,613
 
-**EXP to level up**: 233509870964
+**EXP to level up**: 233,509,870,964
 
 **Death Penalty Recovery**: 100%
 

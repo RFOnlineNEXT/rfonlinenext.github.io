@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 73
 
-**Need EXP (total)**: 7748167598
+**Need EXP (total)**: 7,748,167,598
 
-**EXP to level up**: 830160814
+**EXP to level up**: 830,160,814
 
 **Death Penalty Recovery**: 64%
 

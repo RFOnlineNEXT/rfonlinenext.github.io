@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 53
 
-**Need EXP (total)**: 146015046
+**Need EXP (total)**: 146,015,046
 
-**EXP to level up**: 41718584
+**EXP to level up**: 41,718,584
 
 **Death Penalty Recovery**: 34%
 

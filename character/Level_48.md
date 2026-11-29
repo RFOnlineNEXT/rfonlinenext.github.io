@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 48
 
-**Need EXP (total)**: 27149225
+**Need EXP (total)**: 27,149,225
 
-**EXP to level up**: 7756921
+**EXP to level up**: 7,756,921
 
 **Death Penalty Recovery**: 28%
 

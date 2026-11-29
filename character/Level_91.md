@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 91
 
-**Need EXP (total)**: 426888946493
+**Need EXP (total)**: 426,888,946,493
 
-**EXP to level up**: 58881233999
+**EXP to level up**: 58,881,233,999
 
 **Death Penalty Recovery**: 91%
 

@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 97
 
-**Need EXP (total)**: 864827978932
+**Need EXP (total)**: 864,827,978,932
 
-**EXP to level up**: 78620725357
+**EXP to level up**: 78,620,725,357
 
 **Death Penalty Recovery**: 100%
 

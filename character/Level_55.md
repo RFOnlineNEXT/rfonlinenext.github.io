@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 55
 
-**Need EXP (total)**: 286189489
+**Need EXP (total)**: 286,189,489
 
-**EXP to level up**: 81768425
+**EXP to level up**: 81,768,425
 
 **Death Penalty Recovery**: 37%
 

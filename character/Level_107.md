@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 107
 
-**Need EXP (total)**: 2122817008772
+**Need EXP (total)**: 2,122,817,008,772
 
-**EXP to level up**: 192983364433
+**EXP to level up**: 192,983,364,433
 
 **Death Penalty Recovery**: 100%
 

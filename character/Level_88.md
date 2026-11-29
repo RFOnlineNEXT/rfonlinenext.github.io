@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 88
 
-**Need EXP (total)**: 175033394766
+**Need EXP (total)**: 175,033,394,766
 
-**EXP to level up**: 54320708720
+**EXP to level up**: 54,320,708,720
 
 **Death Penalty Recovery**: 87%
 

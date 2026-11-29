@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 26
 
-**Need EXP (total)**: 55978
+**Need EXP (total)**: 55,978
 
-**EXP to level up**: 12245
+**EXP to level up**: 12,245
 
 **Death Penalty Recovery**: 10%
 

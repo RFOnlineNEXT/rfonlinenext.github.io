@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 69
 
-**Need EXP (total)**: 4924100584
+**Need EXP (total)**: 4,924,100,584
 
-**EXP to level up**: 1016084247
+**EXP to level up**: 1,016,084,247
 
 **Death Penalty Recovery**: 58%
 

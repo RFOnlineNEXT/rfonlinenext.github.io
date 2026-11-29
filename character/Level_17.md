@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 17
 
-**Need EXP (total)**: 4610
+**Need EXP (total)**: 4,610
 
-**EXP to level up**: 1245
+**EXP to level up**: 1,245
 
 **Death Penalty Recovery**: 10%
 

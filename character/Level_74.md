@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 74
 
-**Need EXP (total)**: 8677947709
+**Need EXP (total)**: 8,677,947,709
 
-**EXP to level up**: 929780111
+**EXP to level up**: 929,780,111
 
 **Death Penalty Recovery**: 66%
 

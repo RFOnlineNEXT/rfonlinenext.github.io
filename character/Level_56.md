@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 56
 
-**Need EXP (total)**: 343427386
+**Need EXP (total)**: 343,427,386
 
-**EXP to level up**: 57237897
+**EXP to level up**: 57,237,897
 
 **Death Penalty Recovery**: 39%
 

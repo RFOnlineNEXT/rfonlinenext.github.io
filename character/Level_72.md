@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 72
 
-**Need EXP (total)**: 6918006784
+**Need EXP (total)**: 6,918,006,784
 
-**EXP to level up**: 741215012
+**EXP to level up**: 741,215,012
 
 **Death Penalty Recovery**: 63%
 

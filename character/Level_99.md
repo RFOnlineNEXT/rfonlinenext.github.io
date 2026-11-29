@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 99
 
-**Need EXP (total)**: 1018075496797
+**Need EXP (total)**: 1,018,075,496,797
 
-**EXP to level up**: 75412999762
+**EXP to level up**: 75,412,999,762
 
 **Death Penalty Recovery**: 100%
 

@@ -11,7 +11,7 @@ classes: wide
 
 ## Character Level 13
 
-**Need EXP (total)**: 1254
+**Need EXP (total)**: 1,254
 
 **EXP to level up**: 364
 

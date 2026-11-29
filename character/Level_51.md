@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 51
 
-**Need EXP (total)**: 74497473
+**Need EXP (total)**: 74,497,473
 
-**EXP to level up**: 21284992
+**EXP to level up**: 21,284,992
 
 **Death Penalty Recovery**: 31%
 

@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 115
 
-**Need EXP (total)**: 4550446785677
+**Need EXP (total)**: 4,550,446,785,677
 
-**EXP to level up**: 413676980516
+**EXP to level up**: 413,676,980,516
 
 **Death Penalty Recovery**: 100%
 

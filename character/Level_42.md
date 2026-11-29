@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 42
 
-**Need EXP (total)**: 3089065
+**Need EXP (total)**: 3,089,065
 
-**EXP to level up**: 913667
+**EXP to level up**: 913,667
 
 **Death Penalty Recovery**: 22%
 

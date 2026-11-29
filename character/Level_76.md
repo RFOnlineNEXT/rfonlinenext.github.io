@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 76
 
-**Need EXP (total)**: 11177196649
+**Need EXP (total)**: 11,177,196,649
 
-**EXP to level up**: 1457895215
+**EXP to level up**: 1,457,895,215
 
 **Death Penalty Recovery**: 69%
 

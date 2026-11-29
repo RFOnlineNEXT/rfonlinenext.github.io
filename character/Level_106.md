@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 106
 
-**Need EXP (total)**: 1929833644339
+**Need EXP (total)**: 1,929,833,644,339
 
-**EXP to level up**: 175439422212
+**EXP to level up**: 175,439,422,212
 
 **Death Penalty Recovery**: 100%
 

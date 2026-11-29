@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 89
 
-**Need EXP (total)**: 253798422410
+**Need EXP (total)**: 253,798,422,410
 
-**EXP to level up**: 78765027644
+**EXP to level up**: 78,765,027,644
 
 **Death Penalty Recovery**: 88%
 

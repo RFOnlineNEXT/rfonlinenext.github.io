@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 105
 
-**Need EXP (total)**: 1754394222127
+**Need EXP (total)**: 1,754,394,222,127
 
-**EXP to level up**: 159490383829
+**EXP to level up**: 159,490,383,829
 
 **Death Penalty Recovery**: 100%
 

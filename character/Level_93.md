@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 93
 
-**Need EXP (total)**: 559651408851
+**Need EXP (total)**: 559,651,408,851
 
-**EXP to level up**: 68729120385
+**EXP to level up**: 68,729,120,385
 
 **Death Penalty Recovery**: 94%
 

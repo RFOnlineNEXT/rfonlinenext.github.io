@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 66
 
-**Need EXP (total)**: 2461587515
+**Need EXP (total)**: 2,461,587,515
 
-**EXP to level up**: 507946630
+**EXP to level up**: 507,946,630
 
 **Death Penalty Recovery**: 54%
 

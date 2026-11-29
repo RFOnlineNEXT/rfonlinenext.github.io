@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 27
 
-**Need EXP (total)**: 71092
+**Need EXP (total)**: 71,092
 
-**EXP to level up**: 15114
+**EXP to level up**: 15,114
 
 **Death Penalty Recovery**: 10%
 

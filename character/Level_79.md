@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 79
 
-**Need EXP (total)**: 17296041181
+**Need EXP (total)**: 17,296,041,181
 
-**EXP to level up**: 2385660852
+**EXP to level up**: 2,385,660,852
 
 **Death Penalty Recovery**: 73%
 

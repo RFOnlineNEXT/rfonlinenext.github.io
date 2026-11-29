@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 90
 
-**Need EXP (total)**: 368007712494
+**Need EXP (total)**: 368,007,712,494
 
-**EXP to level up**: 114209290084
+**EXP to level up**: 114,209,290,084
 
 **Death Penalty Recovery**: 90%
 

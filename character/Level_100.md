@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 100
 
-**Need EXP (total)**: 1089340781572
+**Need EXP (total)**: 1,089,340,781,572
 
-**EXP to level up**: 71265284775
+**EXP to level up**: 71,265,284,775
 
 **Death Penalty Recovery**: 100%
 

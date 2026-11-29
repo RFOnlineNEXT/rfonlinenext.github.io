@@ -11,7 +11,7 @@ classes: wide
 
 ## Character Level 16
 
-**Need EXP (total)**: 3365
+**Need EXP (total)**: 3,365
 
 **EXP to level up**: 926
 

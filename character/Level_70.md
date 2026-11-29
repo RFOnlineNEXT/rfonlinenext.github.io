@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 70
 
-**Need EXP (total)**: 5514992654
+**Need EXP (total)**: 5,514,992,654
 
-**EXP to level up**: 590892070
+**EXP to level up**: 590,892,070
 
 **Death Penalty Recovery**: 60%
 

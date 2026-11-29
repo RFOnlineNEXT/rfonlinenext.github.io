@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 101
 
-**Need EXP (total)**: 1198274859729
+**Need EXP (total)**: 1,198,274,859,729
 
-**EXP to level up**: 108934078157
+**EXP to level up**: 108,934,078,157
 
 **Death Penalty Recovery**: 100%
 

@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 45
 
-**Need EXP (total)**: 9223451
+**Need EXP (total)**: 9,223,451
 
-**EXP to level up**: 2862450
+**EXP to level up**: 2,862,450
 
 **Death Penalty Recovery**: 25%
 

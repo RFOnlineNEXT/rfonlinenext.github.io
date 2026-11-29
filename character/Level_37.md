@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 37
 
-**Need EXP (total)**: 625836
+**Need EXP (total)**: 625,836
 
-**EXP to level up**: 121129
+**EXP to level up**: 121,129
 
 **Death Penalty Recovery**: 17%
 

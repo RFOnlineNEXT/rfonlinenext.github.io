@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 62
 
-**Need EXP (total)**: 1025468677
+**Need EXP (total)**: 1,025,468,677
 
-**EXP to level up**: 170911446
+**EXP to level up**: 170,911,446
 
 **Death Penalty Recovery**: 48%
 

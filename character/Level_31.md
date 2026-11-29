@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 31
 
-**Need EXP (total)**: 172161
+**Need EXP (total)**: 172,161
 
-**EXP to level up**: 33321
+**EXP to level up**: 33,321
 
 **Death Penalty Recovery**: 11%
 

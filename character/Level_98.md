@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 98
 
-**Need EXP (total)**: 942662497035
+**Need EXP (total)**: 942,662,497,035
 
-**EXP to level up**: 77834518103
+**EXP to level up**: 77,834,518,103
 
 **Death Penalty Recovery**: 100%
 

@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 104
 
-**Need EXP (total)**: 1594903838298
+**Need EXP (total)**: 1,594,903,838,298
 
-**EXP to level up**: 144991258027
+**EXP to level up**: 144,991,258,027
 
 **Death Penalty Recovery**: 100%
 

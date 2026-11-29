@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 29
 
-**Need EXP (total)**: 111968
+**Need EXP (total)**: 111,968
 
-**EXP to level up**: 22393
+**EXP to level up**: 22,393
 
 **Death Penalty Recovery**: 10%
 

@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 110
 
-**Need EXP (total)**: 2825469438674
+**Need EXP (total)**: 2,825,469,438,674
 
-**EXP to level up**: 256860858061
+**EXP to level up**: 256,860,858,061
 
 **Death Penalty Recovery**: 100%
 

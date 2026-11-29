@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 78
 
-**Need EXP (total)**: 14910380329
+**Need EXP (total)**: 14,910,380,329
 
-**EXP to level up**: 2056604183
+**EXP to level up**: 2,056,604,183
 
 **Death Penalty Recovery**: 72%
 

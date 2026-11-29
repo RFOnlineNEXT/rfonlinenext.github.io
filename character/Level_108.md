@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 108
 
-**Need EXP (total)**: 2335098709649
+**Need EXP (total)**: 2,335,098,709,649
 
-**EXP to level up**: 212281700877
+**EXP to level up**: 212,281,700,877
 
 **Death Penalty Recovery**: 100%
 

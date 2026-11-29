@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 20
 
-**Need EXP (total)**: 11340
+**Need EXP (total)**: 11,340
 
-**EXP to level up**: 2877
+**EXP to level up**: 2,877
 
 **Death Penalty Recovery**: 10%
 

@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 84
 
-**Need EXP (total)**: 45620818612
+**Need EXP (total)**: 45,620,818,612
 
-**EXP to level up**: 11827619640
+**EXP to level up**: 11,827,619,640
 
 **Death Penalty Recovery**: 81%
 

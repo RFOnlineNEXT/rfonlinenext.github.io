@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 112
 
-**Need EXP (total)**: 3418818020795
+**Need EXP (total)**: 3,418,818,020,795
 
-**EXP to level up**: 310801638254
+**EXP to level up**: 310,801,638,254
 
 **Death Penalty Recovery**: 100%
 

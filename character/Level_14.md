@@ -11,7 +11,7 @@ classes: wide
 
 ## Character Level 14
 
-**Need EXP (total)**: 1755
+**Need EXP (total)**: 1,755
 
 **EXP to level up**: 501
 

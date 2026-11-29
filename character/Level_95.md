@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 95
 
-**Need EXP (total)**: 708294823041
+**Need EXP (total)**: 708,294,823,041
 
-**EXP to level up**: 75888731040
+**EXP to level up**: 75,888,731,040
 
 **Death Penalty Recovery**: 97%
 

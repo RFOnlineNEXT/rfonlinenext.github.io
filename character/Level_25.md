@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 25
 
-**Need EXP (total)**: 43733
+**Need EXP (total)**: 43,733
 
-**EXP to level up**: 9831
+**EXP to level up**: 9,831
 
 **Death Penalty Recovery**: 10%
 

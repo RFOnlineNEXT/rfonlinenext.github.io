@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 46
 
-**Need EXP (total)**: 13374003
+**Need EXP (total)**: 13,374,003
 
-**EXP to level up**: 4150552
+**EXP to level up**: 4,150,552
 
 **Death Penalty Recovery**: 26%
 

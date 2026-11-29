@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 32
 
-**Need EXP (total)**: 213479
+**Need EXP (total)**: 213,479
 
-**EXP to level up**: 41318
+**EXP to level up**: 41,318
 
 **Death Penalty Recovery**: 12%
 

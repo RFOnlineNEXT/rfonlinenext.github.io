@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 67
 
-**Need EXP (total)**: 3101600268
+**Need EXP (total)**: 3,101,600,268
 
-**EXP to level up**: 640012753
+**EXP to level up**: 640,012,753
 
 **Death Penalty Recovery**: 55%
 

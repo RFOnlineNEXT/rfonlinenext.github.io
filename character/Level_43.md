@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 43
 
-**Need EXP (total)**: 4417362
+**Need EXP (total)**: 4,417,362
 
-**EXP to level up**: 1328297
+**EXP to level up**: 1,328,297
 
 **Death Penalty Recovery**: 23%
 

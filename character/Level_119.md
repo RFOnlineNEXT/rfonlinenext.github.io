@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 119
 
-**Need EXP (total)**: 6662309138907
+**Need EXP (total)**: 6,662,309,138,907
 
-**EXP to level up**: 605664467173
+**EXP to level up**: 605,664,467,173
 
 **Death Penalty Recovery**: 100%
 

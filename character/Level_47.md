@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 47
 
-**Need EXP (total)**: 19392304
+**Need EXP (total)**: 19,392,304
 
-**EXP to level up**: 6018301
+**EXP to level up**: 6,018,301
 
 **Death Penalty Recovery**: 27%
 

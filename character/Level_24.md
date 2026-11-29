@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 24
 
-**Need EXP (total)**: 33902
+**Need EXP (total)**: 33,902
 
-**EXP to level up**: 7823
+**EXP to level up**: 7,823
 
 **Death Penalty Recovery**: 10%
 

@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 86
 
-**Need EXP (total)**: 86223347176
+**Need EXP (total)**: 86,223,347,176
 
-**EXP to level up**: 24635242050
+**EXP to level up**: 24,635,242,050
 
 **Death Penalty Recovery**: 84%
 

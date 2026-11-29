@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 80
 
-**Need EXP (total)**: 20063407769
+**Need EXP (total)**: 20,063,407,769
 
-**EXP to level up**: 2767366588
+**EXP to level up**: 2,767,366,588
 
 **Death Penalty Recovery**: 75%
 

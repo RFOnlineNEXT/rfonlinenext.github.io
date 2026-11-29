@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 58
 
-**Need EXP (total)**: 494535435
+**Need EXP (total)**: 494,535,435
 
-**EXP to level up**: 82422572
+**EXP to level up**: 82,422,572
 
 **Death Penalty Recovery**: 42%
 

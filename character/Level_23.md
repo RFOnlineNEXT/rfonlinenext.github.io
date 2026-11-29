@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 23
 
-**Need EXP (total)**: 26079
+**Need EXP (total)**: 26,079
 
-**EXP to level up**: 6171
+**EXP to level up**: 6,171
 
 **Death Penalty Recovery**: 10%
 

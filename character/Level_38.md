@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 38
 
-**Need EXP (total)**: 776036
+**Need EXP (total)**: 776,036
 
-**EXP to level up**: 150200
+**EXP to level up**: 150,200
 
 **Death Penalty Recovery**: 18%
 

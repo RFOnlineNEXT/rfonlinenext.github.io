@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 82
 
-**Need EXP (total)**: 27928263614
+**Need EXP (total)**: 27,928,263,614
 
-**EXP to level up**: 4654710602
+**EXP to level up**: 4,654,710,602
 
 **Death Penalty Recovery**: 78%
 

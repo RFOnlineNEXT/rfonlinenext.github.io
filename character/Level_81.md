@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 81
 
-**Need EXP (total)**: 23273553012
+**Need EXP (total)**: 23,273,553,012
 
-**EXP to level up**: 3210145243
+**EXP to level up**: 3,210,145,243
 
 **Death Penalty Recovery**: 76%
 

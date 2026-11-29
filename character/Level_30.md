@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 30
 
-**Need EXP (total)**: 138840
+**Need EXP (total)**: 138,840
 
-**EXP to level up**: 26872
+**EXP to level up**: 26,872
 
 **Death Penalty Recovery**: 10%
 

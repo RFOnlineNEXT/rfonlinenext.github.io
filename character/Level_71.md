@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 71
 
-**Need EXP (total)**: 6176791772
+**Need EXP (total)**: 6,176,791,772
 
-**EXP to level up**: 661799118
+**EXP to level up**: 661,799,118
 
 **Death Penalty Recovery**: 61%
 

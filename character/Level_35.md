@@ -11,9 +11,9 @@ classes: wide
 
 ## Character Level 35
 
-**Need EXP (total)**: 407022
+**Need EXP (total)**: 407,022
 
-**EXP to level up**: 78778
+**EXP to level up**: 78,778
 
 **Death Penalty Recovery**: 15%
 
