@@ -39,15 +39,15 @@ classes: wide
 
   |  Stat |  Total Value  |
   |:------|:--------|
-  | Debuff Hit Rate | + **24.45** % | 
   | ATK | + **190** | 
-  | Debuff Resistance | + **24.44** % | 
   | DEF | + **210** | 
   | Max HP | + **22276** | 
   | ACC | + **209** | 
   | Evasion | + **196** | 
   | Critical Hit Rate | + **204** | 
   | Crit Res | + **204** | 
+  | Debuff Hit Rate | + **24.45** % | 
+  | Debuff Resistance | + **24.44** % | 
   | Max FP | + **1166** | 
 
 ## Level gives access to: 
