@@ -18,7 +18,7 @@ classes: wide
 **Death Penalty Recovery**: 10%
 
 
-[Level 1](/character/Level_1/) <- [All Character Levels](/character/) -> [Level 3](/character/Level_3/)
+[Level 1](/character/Level_1/) < [All Character Levels](/character/) > [Level 3](/character/Level_3/)
 ## Add stats by level up
 
   |  Stat |  Value  |
@@ -32,6 +32,22 @@ classes: wide
   | Crit Res | + **1** | 
   | Debuff Hit Rate | + **0.21** % | 
   | Debuff Resistance | + **0.21** % | 
+
+
+## Total stats - level **1 - 2**
+
+  |  Stat |  Total Value  |
+  |:------|:--------|
+  | Debuff Hit Rate | + **0.21** % | 
+  | ATK | + **1** | 
+  | Debuff Resistance | + **0.21** % | 
+  | DEF | + **1** | 
+  | Max HP | + **72** | 
+  | ACC | + **1** | 
+  | Evasion | + **1** | 
+  | Critical Hit Rate | + **2** | 
+  | Crit Res | + **1** | 
+  | Max FP | + **4** | 
 
 ## Level gives access to: 
 
