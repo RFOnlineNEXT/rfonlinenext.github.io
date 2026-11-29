@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 36
 
-**Need EXP**: 504707
+**Need EXP (total)**: 504707
+
+**EXP to level up**: 97685
 
 **Death Penalty Recovery**: 16%
 
+
+[Level 35](/character/Level_35/)  [All Character Levels](/character/)  [Level 37](/character/Level_37/)
 ## Add stats by level up
 
   |  Stat |  Value  |

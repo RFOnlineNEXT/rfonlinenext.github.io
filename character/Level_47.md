@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 47
 
-**Need EXP**: 19392304
+**Need EXP (total)**: 19392304
+
+**EXP to level up**: 6018301
 
 **Death Penalty Recovery**: 27%
 
+
+[Level 46](/character/Level_46/)  [All Character Levels](/character/)  [Level 48](/character/Level_48/)
 ## Add stats by level up
 
   |  Stat |  Value  |

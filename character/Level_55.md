@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 55
 
-**Need EXP**: 286189489
+**Need EXP (total)**: 286189489
+
+**EXP to level up**: 81768425
 
 **Death Penalty Recovery**: 37%
 
+
+[Level 54](/character/Level_54/)  [All Character Levels](/character/)  [Level 56](/character/Level_56/)
 ## Add stats by level up
 
   |  Stat |  Value  |

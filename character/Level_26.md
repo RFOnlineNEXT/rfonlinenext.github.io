@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 26
 
-**Need EXP**: 55978
+**Need EXP (total)**: 55978
+
+**EXP to level up**: 12245
 
 **Death Penalty Recovery**: 10%
 
+
+[Level 25](/character/Level_25/)  [All Character Levels](/character/)  [Level 27](/character/Level_27/)
 ## Add stats by level up
 
   |  Stat |  Value  |

@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 18
 
-**Need EXP**: 6269
+**Need EXP (total)**: 6269
+
+**EXP to level up**: 1659
 
 **Death Penalty Recovery**: 10%
 
+
+[Level 17](/character/Level_17/)  [All Character Levels](/character/)  [Level 19](/character/Level_19/)
 ## Add stats by level up
 
   |  Stat |  Value  |

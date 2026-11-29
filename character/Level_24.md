@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 24
 
-**Need EXP**: 33902
+**Need EXP (total)**: 33902
+
+**EXP to level up**: 7823
 
 **Death Penalty Recovery**: 10%
 
+
+[Level 23](/character/Level_23/)  [All Character Levels](/character/)  [Level 25](/character/Level_25/)
 ## Add stats by level up
 
   |  Stat |  Value  |

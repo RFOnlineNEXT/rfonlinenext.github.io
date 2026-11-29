@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 21
 
-**Need EXP**: 15082
+**Need EXP (total)**: 15082
+
+**EXP to level up**: 3742
 
 **Death Penalty Recovery**: 10%
 
+
+[Level 20](/character/Level_20/)  [All Character Levels](/character/)  [Level 22](/character/Level_22/)
 ## Add stats by level up
 
   |  Stat |  Value  |

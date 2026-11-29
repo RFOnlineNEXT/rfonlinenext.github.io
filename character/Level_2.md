@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 2
 
-**Need EXP**: 20
+**Need EXP (total)**: 20
+
+**EXP to level up**: 20
 
 **Death Penalty Recovery**: 10%
 
+
+[Level 1](/character/Level_1/)  [All Character Levels](/character/)  [Level 3](/character/Level_3/)
 ## Add stats by level up
 
   |  Stat |  Value  |

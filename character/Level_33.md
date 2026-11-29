@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 33
 
-**Need EXP**: 264713
+**Need EXP (total)**: 264713
+
+**EXP to level up**: 51234
 
 **Death Penalty Recovery**: 13%
 
+
+[Level 32](/character/Level_32/)  [All Character Levels](/character/)  [Level 34](/character/Level_34/)
 ## Add stats by level up
 
   |  Stat |  Value  |

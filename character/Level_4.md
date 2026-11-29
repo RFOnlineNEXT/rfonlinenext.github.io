@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 4
 
-**Need EXP**: 45
+**Need EXP (total)**: 45
+
+**EXP to level up**: 15
 
 **Death Penalty Recovery**: 10%
 
+
+[Level 3](/character/Level_3/)  [All Character Levels](/character/)  [Level 5](/character/Level_5/)
 ## Add stats by level up
 
   |  Stat |  Value  |

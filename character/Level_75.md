@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 75
 
-**Need EXP**: 9719301434
+**Need EXP (total)**: 9719301434
+
+**EXP to level up**: 1041353725
 
 **Death Penalty Recovery**: 67%
 
+
+[Level 74](/character/Level_74/)  [All Character Levels](/character/)  [Level 76](/character/Level_76/)
 ## Add stats by level up
 
   |  Stat |  Value  |

@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 13
 
-**Need EXP**: 1254
+**Need EXP (total)**: 1254
+
+**EXP to level up**: 364
 
 **Death Penalty Recovery**: 10%
 
+
+[Level 12](/character/Level_12/)  [All Character Levels](/character/)  [Level 14](/character/Level_14/)
 ## Add stats by level up
 
   |  Stat |  Value  |

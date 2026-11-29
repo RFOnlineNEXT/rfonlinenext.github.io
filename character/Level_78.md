@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 78
 
-**Need EXP**: 14910380329
+**Need EXP (total)**: 14910380329
+
+**EXP to level up**: 2056604183
 
 **Death Penalty Recovery**: 72%
 
+
+[Level 77](/character/Level_77/)  [All Character Levels](/character/)  [Level 79](/character/Level_79/)
 ## Add stats by level up
 
   |  Stat |  Value  |

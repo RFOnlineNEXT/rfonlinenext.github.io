@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 113
 
-**Need EXP**: 3760699822874
+**Need EXP (total)**: 3760699822874
+
+**EXP to level up**: 341881802079
 
 **Death Penalty Recovery**: 100%
 
+
+[Level 112](/character/Level_112/)  [All Character Levels](/character/)  [Level 114](/character/Level_114/)
 ## Add stats by level up
 
   |  Stat |  Value  |

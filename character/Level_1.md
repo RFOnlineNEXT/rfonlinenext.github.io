@@ -11,10 +11,12 @@ classes: wide
 
 ## Character Level 1
 
-**Need EXP**: 0
+**Need EXP (total)**: 0
 
 **Death Penalty Recovery**: 10%
 
+
+[All Character Levels](/character/)  [Level 2](/character/Level_2/)
 ## Add stats by level up
 
   |  Stat |  Value  |

@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 94
 
-**Need EXP**: 632406092001
+**Need EXP (total)**: 632406092001
+
+**EXP to level up**: 72754683150
 
 **Death Penalty Recovery**: 96%
 
+
+[Level 93](/character/Level_93/)  [All Character Levels](/character/)  [Level 95](/character/Level_95/)
 ## Add stats by level up
 
   |  Stat |  Value  |

@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 45
 
-**Need EXP**: 9223451
+**Need EXP (total)**: 9223451
+
+**EXP to level up**: 2862450
 
 **Death Penalty Recovery**: 25%
 
+
+[Level 44](/character/Level_44/)  [All Character Levels](/character/)  [Level 46](/character/Level_46/)
 ## Add stats by level up
 
   |  Stat |  Value  |

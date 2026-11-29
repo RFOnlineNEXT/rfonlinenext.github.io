@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 120
 
-**Need EXP**: 7328540052797
+**Need EXP (total)**: 7328540052797
+
+**EXP to level up**: 666230913890
 
 **Death Penalty Recovery**: 100%
 
+
+[Level 119](/character/Level_119/)  [All Character Levels](/character/)  
 ## Add stats by level up
 
   |  Stat |  Value  |

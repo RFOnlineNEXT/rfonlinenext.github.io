@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 64
 
-**Need EXP**: 1550508639
+**Need EXP (total)**: 1550508639
+
+**EXP to level up**: 319946227
 
 **Death Penalty Recovery**: 51%
 
+
+[Level 63](/character/Level_63/)  [All Character Levels](/character/)  [Level 65](/character/Level_65/)
 ## Add stats by level up
 
   |  Stat |  Value  |

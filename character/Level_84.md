@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 84
 
-**Need EXP**: 45620818612
+**Need EXP (total)**: 45620818612
+
+**EXP to level up**: 11827619640
 
 **Death Penalty Recovery**: 81%
 
+
+[Level 83](/character/Level_83/)  [All Character Levels](/character/)  [Level 85](/character/Level_85/)
 ## Add stats by level up
 
   |  Stat |  Value  |

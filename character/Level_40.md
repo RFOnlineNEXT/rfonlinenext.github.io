@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 40
 
-**Need EXP**: 1542836
+**Need EXP (total)**: 1542836
+
+**EXP to level up**: 448626
 
 **Death Penalty Recovery**: 20%
 
+
+[Level 39](/character/Level_39/)  [All Character Levels](/character/)  [Level 41](/character/Level_41/)
 ## Add stats by level up
 
   |  Stat |  Value  |

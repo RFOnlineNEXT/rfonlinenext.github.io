@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 15
 
-**Need EXP**: 2439
+**Need EXP (total)**: 2439
+
+**EXP to level up**: 684
 
 **Death Penalty Recovery**: 10%
 
+
+[Level 14](/character/Level_14/)  [All Character Levels](/character/)  [Level 16](/character/Level_16/)
 ## Add stats by level up
 
   |  Stat |  Value  |

@@ -11,10 +11,14 @@ classes: wide
 
 ## Character Level 105
 
-**Need EXP**: 1754394222127
+**Need EXP (total)**: 1754394222127
+
+**EXP to level up**: 159490383829
 
 **Death Penalty Recovery**: 100%
 
+
+[Level 104](/character/Level_104/)  [All Character Levels](/character/)  [Level 106](/character/Level_106/)
 ## Add stats by level up
 
   |  Stat |  Value  |
