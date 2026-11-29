@@ -18,7 +18,7 @@ classes: wide
 **Death Penalty Recovery**: 36%
 
 
-[Level 53](/character/Level_53/)  [All Character Levels](/character/)  [Level 55](/character/Level_55/)
+[Level 53](/character/Level_53/) <- [All Character Levels](/character/) -> [Level 55](/character/Level_55/)
 ## Add stats by level up
 
   |  Stat |  Value  |

@@ -18,7 +18,7 @@ classes: wide
 **Death Penalty Recovery**: 100%
 
 
-[Level 98](/character/Level_98/)  [All Character Levels](/character/)  [Level 100](/character/Level_100/)
+[Level 98](/character/Level_98/) <- [All Character Levels](/character/) -> [Level 100](/character/Level_100/)
 ## Add stats by level up
 
   |  Stat |  Value  |
