@@ -15,8 +15,9 @@ classes: wide
 
 **Имя**: Интел.
 
-**Hidden/Скрытый**: false
-**In % / в %**: false
+**Hidden/Скрытый**: -
+
+**In % / в %**: -
 
 
 

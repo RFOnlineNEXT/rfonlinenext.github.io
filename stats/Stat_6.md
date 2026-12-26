@@ -15,8 +15,9 @@ classes: wide
 
 **Имя**: Скор.
 
-**Hidden/Скрытый**: false
-**In % / в %**: false
+**Hidden/Скрытый**: -
+
+**In % / в %**: -
 
 
 
