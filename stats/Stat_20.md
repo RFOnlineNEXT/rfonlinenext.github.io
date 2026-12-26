@@ -1,0 +1,29 @@
+---
+title: "Stat: Force ATK / Силовая атака"
+permalink: /stats/Stat_20/
+excerpt: "RF ONLINE NEXT Stat: Force ATK / Силовая атака"
+ref: "Stat_20.md"
+last_modified_at: 2026-12-26
+locale: en
+toc: true
+classes: wide
+---
+
+## Stat 20
+
+**Name**: Force ATK
+
+**Имя**: Силовая атака
+
+**Description**: Increases base Force damage.
+
+**Описание**: Увеличивает базовый силовой урон.
+
+**Hidden/Скрытый**: true
+**In % / в %**: false
+
+
+
+## Related Status/Связанные статы
+
+-
