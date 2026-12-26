@@ -14,6 +14,8 @@ docs:
       url: /biosuits/
     - title: "Character"
       url: /character/
+    - title: "Stats"
+      url: /stats/
     - title: "Sacred Weapons"
       url: /sacredweapons/
     - title: "Factions"
