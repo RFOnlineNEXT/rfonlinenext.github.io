@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[STR](/stats/Stat_1/)*1+[INT](/stats/Stat_4/)*1+[Max ATK HR](/stats/Stat_98/)
 
-EN: [STR](/stats/Stat_1/)*1+[INT](/stats/Stat_4/)*1+[Max ATK HR](/stats/Stat_98/)
-
-RU: [Сила](/stats/Stat_1/)*1+[Интел.](/stats/Stat_4/)*1+[Меткость ульт.-атаки](/stats/Stat_98/)
+## Формула расчёта стата
+[Сила](/stats/Stat_1/)*1+[Интел.](/stats/Stat_4/)*1+[Меткость ульт.-атаки](/stats/Stat_98/)
 
 
 ## Related Stats/Зависящие статы

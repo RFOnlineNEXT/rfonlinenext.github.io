@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[VIT](/stats/Stat_3/)*90+[Max HP](/stats/Stat_37/)
 
-EN: [VIT](/stats/Stat_3/)*90+[Max HP](/stats/Stat_37/)
-
-RU: [Стойк.](/stats/Stat_3/)*90+[Запас здоровья](/stats/Stat_37/)
+## Формула расчёта стата
+[Стойк.](/stats/Stat_3/)*90+[Запас здоровья](/stats/Stat_37/)
 
 
 ## Related Stats/Зависящие статы

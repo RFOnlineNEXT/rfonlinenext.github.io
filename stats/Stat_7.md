@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[STR](/stats/Stat_1/)*1+[Physical ATK](/stats/Stat_7/)
 
-EN: [STR](/stats/Stat_1/)*1+[Physical ATK](/stats/Stat_7/)
-
-RU: [Сила](/stats/Stat_1/)*1+[Физическая атака](/stats/Stat_7/)
+## Формула расчёта стата
+[Сила](/stats/Stat_1/)*1+[Физическая атака](/stats/Stat_7/)
 
 
 ## Related Stats/Зависящие статы

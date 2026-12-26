@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[VIT](/stats/Stat_3/)*1+[HP Inj. Recov](/stats/Stat_83/)
 
-EN: [VIT](/stats/Stat_3/)*1+[HP Inj. Recov](/stats/Stat_83/)
-
-RU: [Стойк.](/stats/Stat_3/)*1+[Восст. лек.](/stats/Stat_83/)
+## Формула расчёта стата
+[Стойк.](/stats/Stat_3/)*1+[Восст. лек.](/stats/Stat_83/)
 
 
 ## Related Stats/Зависящие статы

@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[DEX](/stats/Stat_2/)*1+[Critical Hit Rate](/stats/Stat_41/)
 
-EN: [DEX](/stats/Stat_2/)*1+[Critical Hit Rate](/stats/Stat_41/)
-
-RU: [Ловк.](/stats/Stat_2/)*1+[Крит. шанс](/stats/Stat_41/)
+## Формула расчёта стата
+[Ловк.](/stats/Stat_2/)*1+[Крит. шанс](/stats/Stat_41/)
 
 
 ## Related Stats/Зависящие статы

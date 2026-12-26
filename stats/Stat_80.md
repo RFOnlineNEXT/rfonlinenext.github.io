@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+10000+[Movement Speed](/stats/Stat_80/)
 
-EN: 10000+[Movement Speed](/stats/Stat_80/)
-
-RU: 10000+[Скорость передвижения](/stats/Stat_80/)
+## Формула расчёта стата
+10000+[Скорость передвижения](/stats/Stat_80/)
 
 
 ## Related Stats/Зависящие статы

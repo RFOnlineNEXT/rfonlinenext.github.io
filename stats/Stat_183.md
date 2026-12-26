@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+([Evasion](/stats/Stat_40/)/3)+[Fixed PVE Evasion](/stats/Stat_183/)
 
-EN: ([Evasion](/stats/Stat_40/)/3)+[Fixed PVE Evasion](/stats/Stat_183/)
-
-RU: ([Уклонение](/stats/Stat_40/)/3)+[Фикс. уклон. PvE](/stats/Stat_183/)
+## Формула расчёта стата
+([Уклонение](/stats/Stat_40/)/3)+[Фикс. уклон. PvE](/stats/Stat_183/)
 
 
 ## Related Stats/Зависящие статы

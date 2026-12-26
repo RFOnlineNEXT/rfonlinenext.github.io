@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[VIT](/stats/Stat_3/)*2+[HP Regeneration](/stats/Stat_85/)
 
-EN: [VIT](/stats/Stat_3/)*2+[HP Regeneration](/stats/Stat_85/)
-
-RU: [Стойк.](/stats/Stat_3/)*2+[Реген. здоровья](/stats/Stat_85/)
+## Формула расчёта стата
+[Стойк.](/stats/Stat_3/)*2+[Реген. здоровья](/stats/Stat_85/)
 
 
 ## Related Stats/Зависящие статы

@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[INT](/stats/Stat_4/)*1+[Force ACC](/stats/Stat_22/)
 
-EN: [INT](/stats/Stat_4/)*1+[Force ACC](/stats/Stat_22/)
-
-RU: [Интел.](/stats/Stat_4/)*1+[Силовая меткость](/stats/Stat_22/)
+## Формула расчёта стата
+[Интел.](/stats/Stat_4/)*1+[Силовая меткость](/stats/Stat_22/)
 
 
 ## Related Stats/Зависящие статы

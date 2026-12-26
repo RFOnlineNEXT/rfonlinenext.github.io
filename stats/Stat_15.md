@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[P.Crit Hit Dmg Reduc](/stats/Stat_15/)-[P.Crit Hit Dmg Taken Increase](/stats/Stat_14/)
 
-EN: [P.Crit Hit Dmg Reduc](/stats/Stat_15/)-[P.Crit Hit Dmg Taken Increase](/stats/Stat_14/)
-
-RU: [Сниж. физ. крит. урона](/stats/Stat_15/)-[Увелич. получ. физ. крит. ур.](/stats/Stat_14/)
+## Формула расчёта стата
+[Сниж. физ. крит. урона](/stats/Stat_15/)-[Увелич. получ. физ. крит. ур.](/stats/Stat_14/)
 
 
 ## Related Stats/Зависящие статы

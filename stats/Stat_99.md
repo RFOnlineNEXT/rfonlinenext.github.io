@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[AGI](/stats/Stat_6/)*2+[Max ATK Res](/stats/Stat_99/)
 
-EN: [AGI](/stats/Stat_6/)*2+[Max ATK Res](/stats/Stat_99/)
-
-RU: [Скор.](/stats/Stat_6/)*2+[Сопр. ульт.-атаке](/stats/Stat_99/)
+## Формула расчёта стата
+[Скор.](/stats/Stat_6/)*2+[Сопр. ульт.-атаке](/stats/Stat_99/)
 
 
 ## Related Stats/Зависящие статы

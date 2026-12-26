@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+([VIT](/stats/Stat_3/)*5+[HP Inj. Count](/stats/Stat_144/))
 
-EN: ([VIT](/stats/Stat_3/)*5+[HP Inj. Count](/stats/Stat_144/))
-
-RU: ([Стойк.](/stats/Stat_3/)*5+[Кол-во лекарств](/stats/Stat_144/))
+## Формула расчёта стата
+([Стойк.](/stats/Stat_3/)*5+[Кол-во лекарств](/stats/Stat_144/))
 
 
 ## Related Stats/Зависящие статы

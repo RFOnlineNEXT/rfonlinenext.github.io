@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[ST CD Reduc](/stats/Stat_54/)-[ST CD Increase](/stats/Stat_55/)
 
-EN: [ST CD Reduc](/stats/Stat_54/)-[ST CD Increase](/stats/Stat_55/)
-
-RU: [Ускор. перезар. (1 цель)](/stats/Stat_54/)-[Увелич. перезар. (1 цель)](/stats/Stat_55/)
+## Формула расчёта стата
+[Ускор. перезар. (1 цель)](/stats/Stat_54/)-[Увелич. перезар. (1 цель)](/stats/Stat_55/)
 
 
 ## Related Stats/Зависящие статы

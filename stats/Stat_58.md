@@ -27,11 +27,11 @@ Applies up to 50%.
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[Skill CD Reduc](/stats/Stat_58/)-[Skill CD Increase](/stats/Stat_59/)
 
-EN: [Skill CD Reduc](/stats/Stat_58/)-[Skill CD Increase](/stats/Stat_59/)
-
-RU: [Ускор. перезар. навыков](/stats/Stat_58/)-[Увелич. перезар. навыков](/stats/Stat_59/)
+## Формула расчёта стата
+[Ускор. перезар. навыков](/stats/Stat_58/)-[Увелич. перезар. навыков](/stats/Stat_59/)
 
 
 ## Related Stats/Зависящие статы

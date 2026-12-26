@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[AGI](/stats/Stat_6/)*1+[Crit Res](/stats/Stat_42/)
 
-EN: [AGI](/stats/Stat_6/)*1+[Crit Res](/stats/Stat_42/)
-
-RU: [Скор.](/stats/Stat_6/)*1+[Крит. сопрот.](/stats/Stat_42/)
+## Формула расчёта стата
+[Скор.](/stats/Stat_6/)*1+[Крит. сопрот.](/stats/Stat_42/)
 
 
 ## Related Stats/Зависящие статы

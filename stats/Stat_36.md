@@ -25,11 +25,11 @@ classes: wide
 
 
 
-## Formula for stat/Формула расчёта стата
+## Formula for stat
+[DEX](/stats/Stat_2/)*1+[DEF](/stats/Stat_36/)
 
-EN: [DEX](/stats/Stat_2/)*1+[DEF](/stats/Stat_36/)
-
-RU: [Ловк.](/stats/Stat_2/)*1+[Защита](/stats/Stat_36/)
+## Формула расчёта стата
+[Ловк.](/stats/Stat_2/)*1+[Защита](/stats/Stat_36/)
 
 
 ## Related Stats/Зависящие статы
