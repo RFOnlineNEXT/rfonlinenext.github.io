@@ -13,20 +13,20 @@ classes: wide
 
   | Nr |   Name    |    Имя    | % | Hidden/Скрытый | Details/Подробнее   |
   |:---|:---------:|:---------:|:--|:-------|:--------------------|
-  | **1** | STR | Сила |  | - |  | [STR](/stats/Stat_1/) | 
-  | **2** | DEX | Ловк. |  | - |  | [DEX](/stats/Stat_2/) | 
-  | **3** | VIT | Стойк. |  | - |  | [VIT](/stats/Stat_3/) | 
-  | **4** | INT | Интел. |  | - |  | [INT](/stats/Stat_4/) | 
-  | **5** | WIS | Мудрость |  | - |  | [WIS](/stats/Stat_5/) | 
-  | **6** | AGI | Скор. |  | - |  | [AGI](/stats/Stat_6/) | 
+  | **1** | STR | Сила |  |  |  | [STR](/stats/Stat_1/) | 
+  | **2** | DEX | Ловк. |  |  |  | [DEX](/stats/Stat_2/) | 
+  | **3** | VIT | Стойк. |  |  |  | [VIT](/stats/Stat_3/) | 
+  | **4** | INT | Интел. |  |  |  | [INT](/stats/Stat_4/) | 
+  | **5** | WIS | Мудрость |  |  |  | [WIS](/stats/Stat_5/) | 
+  | **6** | AGI | Скор. |  |  |  | [AGI](/stats/Stat_6/) | 
   | **7** | Physical ATK | Физическая атака |  | + |  | [Physical ATK](/stats/Stat_7/) | 
   | **8** | Physical DEF | Физическая защита |  | + |  | [Physical DEF](/stats/Stat_8/) | 
   | **9** | Physical ACC | Физическая меткость |  | + |  | [Physical ACC](/stats/Stat_9/) | 
   | **10** | P.Crit Rate | Физ. крит. шанс |  | + |  | [P.Crit Rate](/stats/Stat_10/) | 
   | **11** | P.Crit Dmg | Физ. крит. урон |  | + |  | [P.Crit Dmg](/stats/Stat_11/) | 
   | **12** | P.Crit Dmg Boost | Увелич. физ. крит. урона | % | + |  | [P.Crit Dmg Boost](/stats/Stat_12/) | 
-  | **13** | P.Crit Hit Dmg Dealt Reduc | Сниж. наносим. физ. крит. ур. |  | - |  | [P.Crit Hit Dmg Dealt Reduc](/stats/Stat_13/) | 
-  | **14** | P.Crit Hit Dmg Taken Increase | Увелич. получ. физ. крит. ур. |  | - |  | [P.Crit Hit Dmg Taken Increase](/stats/Stat_14/) | 
+  | **13** | P.Crit Hit Dmg Dealt Reduc | Сниж. наносим. физ. крит. ур. |  |  |  | [P.Crit Hit Dmg Dealt Reduc](/stats/Stat_13/) | 
+  | **14** | P.Crit Hit Dmg Taken Increase | Увелич. получ. физ. крит. ур. |  |  |  | [P.Crit Hit Dmg Taken Increase](/stats/Stat_14/) | 
   | **15** | P.Crit Hit Dmg Reduc | Сниж. физ. крит. урона | % | + |  | [P.Crit Hit Dmg Reduc](/stats/Stat_15/) | 
   | **16** | Physical ATK Boost | Увелич. физ. атаки | % | + |  | [Physical ATK Boost](/stats/Stat_16/) | 
   | **17** | Physical DEF Boost | Увелич. физ. защиты | % | + |  | [Physical DEF Boost](/stats/Stat_17/) | 
@@ -38,15 +38,15 @@ classes: wide
   | **23** | F.Crit Rate | Сил. крит. шанс |  | + |  | [F.Crit Rate](/stats/Stat_23/) | 
   | **24** | F.Crit Dmg | Сил. крит. урон |  | + |  | [F.Crit Dmg](/stats/Stat_24/) | 
   | **25** | F.Crit Dmg Boost | Увелич. сил. крит. урона | % | + |  | [F.Crit Dmg Boost](/stats/Stat_25/) | 
-  | **26** | F.Crit Hit Dmg Dealt Reduc | Сниж. наносим. сил. крит. ур. | % | - |  | [F.Crit Hit Dmg Dealt Reduc](/stats/Stat_26/) | 
-  | **27** | F.Crit Hit Dmg Taken Increase | Увелич. получ. сил. крит. ур. | % | - |  | [F.Crit Hit Dmg Taken Increase](/stats/Stat_27/) | 
+  | **26** | F.Crit Hit Dmg Dealt Reduc | Сниж. наносим. сил. крит. ур. | % |  |  | [F.Crit Hit Dmg Dealt Reduc](/stats/Stat_26/) | 
+  | **27** | F.Crit Hit Dmg Taken Increase | Увелич. получ. сил. крит. ур. | % |  |  | [F.Crit Hit Dmg Taken Increase](/stats/Stat_27/) | 
   | **28** | F.Crit Hit Dmg Reduc | Сниж. сил. крит. урона | % | + |  | [F.Crit Hit Dmg Reduc](/stats/Stat_28/) | 
   | **29** | Force ATK Boost | Увелич. силовой атаки | % | + |  | [Force ATK Boost](/stats/Stat_29/) | 
   | **30** | Force DEF Boost | Увелич. силовой защиты | % | + |  | [Force DEF Boost](/stats/Stat_30/) | 
   | **31** | Force ACC Boost | Увелич. сил. меткости | % | + |  | [Force ACC Boost](/stats/Stat_31/) | 
   | **32** | F.Crit Rate Boost | Увелич. сил. крит. шанса | % | + |  | [F.Crit Rate Boost](/stats/Stat_32/) | 
   | **33** | Weapon ATK | Атака оружием |  | + |  | [Weapon ATK](/stats/Stat_33/) | 
-  | **34** | Armor DEF | Защита брони |  | - |  | [Armor DEF](/stats/Stat_34/) | 
+  | **34** | Armor DEF | Защита брони |  |  |  | [Armor DEF](/stats/Stat_34/) | 
   | **35** | ATK | Атака |  | + |  | [ATK](/stats/Stat_35/) | 
   | **36** | DEF | Защита |  | + |  | [DEF](/stats/Stat_36/) | 
   | **37** | Max HP | Запас здоровья |  | + |  | [Max HP](/stats/Stat_37/) | 
@@ -67,11 +67,11 @@ classes: wide
   | **52** | AoE Dmg Boost | Увел. ур. (обл.) | % | + |  | [AoE Dmg Boost](/stats/Stat_52/) | 
   | **53** | AoE Dmg Reduc | Сниж. ур. (обл.) | % | + |  | [AoE Dmg Reduc](/stats/Stat_53/) | 
   | **54** | ST CD Reduc | Ускор. перезар. (1 цель) | % | + |  | [ST CD Reduc](/stats/Stat_54/) | 
-  | **55** | ST CD Increase | Увелич. перезар. (1 цель) | % | - |  | [ST CD Increase](/stats/Stat_55/) | 
+  | **55** | ST CD Increase | Увелич. перезар. (1 цель) | % |  |  | [ST CD Increase](/stats/Stat_55/) | 
   | **56** | AoE CD Reduc | Ускор. перезар. (обл.) | % | + |  | [AoE CD Reduc](/stats/Stat_56/) | 
-  | **57** | AoE CD Increase | Увелич. перезар. (обл.) | % | - |  | [AoE CD Increase](/stats/Stat_57/) | 
+  | **57** | AoE CD Increase | Увелич. перезар. (обл.) | % |  |  | [AoE CD Increase](/stats/Stat_57/) | 
   | **58** | Skill CD Reduc | Ускор. перезар. навыков | % | + |  | [Skill CD Reduc](/stats/Stat_58/) | 
-  | **59** | Skill CD Increase | Увелич. перезар. навыков | % | - |  | [Skill CD Increase](/stats/Stat_59/) | 
+  | **59** | Skill CD Increase | Увелич. перезар. навыков | % |  |  | [Skill CD Increase](/stats/Stat_59/) | 
   | **60** | PVE Dmg Reduc | Снижение урона в PvE | % | + |  | [PVE Dmg Reduc](/stats/Stat_60/) | 
   | **61** | PVE Damage Boost | Увеличение урона в PvE | % | + |  | [PVE Damage Boost](/stats/Stat_61/) | 
   | **62** | PVP Damage Reduction | Снижение урона в PvP | % | + |  | [PVP Damage Reduction](/stats/Stat_62/) | 
@@ -100,7 +100,7 @@ classes: wide
   | **85** | HP Regeneration | Реген. здоровья |  | + |  | [HP Regeneration](/stats/Stat_85/) | 
   | **86** | Credit Gain | Кредиты | % | + |  | [Credit Gain](/stats/Stat_86/) | 
   | **87** | EXP Gain | Опыт | % | + |  | [EXP Gain](/stats/Stat_87/) | 
-  | **88** | Activation Duration Increase | Увелич. времени актив. | % | - |  | [Activation Duration Increase](/stats/Stat_88/) | 
+  | **88** | Activation Duration Increase | Увелич. времени актив. | % |  |  | [Activation Duration Increase](/stats/Stat_88/) | 
   | **89** | Crit Dmg Boost | Крит. урон | % | + |  | [Crit Dmg Boost](/stats/Stat_89/) | 
   | **90** | Crit Dmg Reduc | Сниж. крит. урона | % | + |  | [Crit Dmg Reduc](/stats/Stat_90/) | 
   | **91** | Max FP | Запас энергии |  | + |  | [Max FP](/stats/Stat_91/) | 
@@ -126,23 +126,23 @@ classes: wide
   | **111** | Skill Damage Boost | Увел. ур. навыков | % | + |  | [Skill Damage Boost](/stats/Stat_111/) | 
   | **112** | Skill Dmg Reduc | Сниж. ур. навыков | % | + |  | [Skill Dmg Reduc](/stats/Stat_112/) | 
   | **113** | Bind Hit Rate | Шанс наложения пут | % | + |  | [Bind Hit Rate](/stats/Stat_113/) | 
-  | **114** | Fear Hit Rate | Шанс устрашения | % | - |  | [Fear Hit Rate](/stats/Stat_114/) | 
+  | **114** | Fear Hit Rate | Шанс устрашения | % |  |  | [Fear Hit Rate](/stats/Stat_114/) | 
   | **115** | Stun Hit Rate | Шанс оглушения | % | + |  | [Stun Hit Rate](/stats/Stat_115/) | 
   | **116** | Taunt Hit Rate | Шанс провокации | % | + |  | [Taunt Hit Rate](/stats/Stat_116/) | 
-  | **117** | Sleep Hit Rate | Шанс усыпления | % | - |  | [Sleep Hit Rate](/stats/Stat_117/) | 
-  | **118** | Blind Hit Rate | Шанс ослепления | % | - |  | [Blind Hit Rate](/stats/Stat_118/) | 
-  | **119** | Silence Hit Rate | Шанс немоты | % | - |  | [Silence Hit Rate](/stats/Stat_119/) | 
+  | **117** | Sleep Hit Rate | Шанс усыпления | % |  |  | [Sleep Hit Rate](/stats/Stat_117/) | 
+  | **118** | Blind Hit Rate | Шанс ослепления | % |  |  | [Blind Hit Rate](/stats/Stat_118/) | 
+  | **119** | Silence Hit Rate | Шанс немоты | % |  |  | [Silence Hit Rate](/stats/Stat_119/) | 
   | **120** | Knockback Hit Rate | Шанс отталкивания | % | + |  | [Knockback Hit Rate](/stats/Stat_120/) | 
   | **121** | Knockdown Hit Rate | Шанс опрокидывания | % | + |  | [Knockdown Hit Rate](/stats/Stat_121/) | 
   | **122** | Pull Hit Rate | Шанс притягивания | % | + |  | [Pull Hit Rate](/stats/Stat_122/) | 
   | **123** | Airborne Hit Rate | Шанс подбрас. | % | + |  | [Airborne Hit Rate](/stats/Stat_123/) | 
   | **124** | Bind Resistance | Сопр. связыванию | % | + |  | [Bind Resistance](/stats/Stat_124/) | 
-  | **125** | Fear Resistance | Сопр. устрашению | % | - |  | [Fear Resistance](/stats/Stat_125/) | 
+  | **125** | Fear Resistance | Сопр. устрашению | % |  |  | [Fear Resistance](/stats/Stat_125/) | 
   | **126** | Stun Resistance | Сопр. оглушению | % | + |  | [Stun Resistance](/stats/Stat_126/) | 
   | **127** | Taunt Resistance | Сопр. провокации | % | + |  | [Taunt Resistance](/stats/Stat_127/) | 
-  | **128** | Sleep Resistance | Сопр. усыплению | % | - |  | [Sleep Resistance](/stats/Stat_128/) | 
-  | **129** | Blind Resistance | Сопр. ослеплению | % | - |  | [Blind Resistance](/stats/Stat_129/) | 
-  | **130** | Silence Resistance | Сопр. немоте | % | - |  | [Silence Resistance](/stats/Stat_130/) | 
+  | **128** | Sleep Resistance | Сопр. усыплению | % |  |  | [Sleep Resistance](/stats/Stat_128/) | 
+  | **129** | Blind Resistance | Сопр. ослеплению | % |  |  | [Blind Resistance](/stats/Stat_129/) | 
+  | **130** | Silence Resistance | Сопр. немоте | % |  |  | [Silence Resistance](/stats/Stat_130/) | 
   | **131** | Knockback Resistance | Сопр. отталкив. | % | + |  | [Knockback Resistance](/stats/Stat_131/) | 
   | **132** | Knockdown Resistance | Сопр. опрокид. | % | + |  | [Knockdown Resistance](/stats/Stat_132/) | 
   | **133** | Pull Resistance | Сопр. притягив. | % | + |  | [Pull Resistance](/stats/Stat_133/) | 
@@ -177,34 +177,34 @@ classes: wide
   | **162** | Fix Skill Dmg Res | Сопр. фикс. урону навыков |  | + |  | [Fix Skill Dmg Res](/stats/Stat_162/) | 
   | **163** | Heal Recov | Эффект. лечения |  | + |  | [Heal Recov](/stats/Stat_163/) | 
   | **164** | Heal Recov Boost | Усиление лечения | % | + |  | [Heal Recov Boost](/stats/Stat_164/) | 
-  | **165** | Healing Skill Recovery Decrease | Сниж. эффект. лечения |  | - |  | [Healing Skill Recovery Decrease](/stats/Stat_165/) | 
-  | **166** | Healing Skill Recovery Reduction | Сниж. эффект. лечения | % | - |  | [Healing Skill Recovery Reduction](/stats/Stat_166/) | 
+  | **165** | Healing Skill Recovery Decrease | Сниж. эффект. лечения |  |  |  | [Healing Skill Recovery Decrease](/stats/Stat_165/) | 
+  | **166** | Healing Skill Recovery Reduction | Сниж. эффект. лечения | % |  |  | [Healing Skill Recovery Reduction](/stats/Stat_166/) | 
   | **167** | FP Cost Reduc | Сниж. расхода энергии | % | + |  | [FP Cost Reduc](/stats/Stat_167/) | 
   | **168** | Freeze Hit Rate | Шанс заморозки | % | + |  | [Freeze Hit Rate](/stats/Stat_168/) | 
   | **169** | Freeze Resistance | Сопр. заморозке | % | + |  | [Freeze Resistance](/stats/Stat_169/) | 
-  | **170** | EMP Hit Rate | Шанс электрошока | % | - |  | [EMP Hit Rate](/stats/Stat_170/) | 
-  | **171** | EMP Resistance | Сопр. электрошоку | % | - |  | [EMP Resistance](/stats/Stat_171/) | 
-  | **172** | Hacking Hit Rate | Шанс взлома | % | - |  | [Hacking Hit Rate](/stats/Stat_172/) | 
-  | **173** | Hacking Resistance | Сопр. взлому | % | - |  | [Hacking Resistance](/stats/Stat_173/) | 
-  | **174** | Restraint Hit Rate | Шанс оцепенения | % | - |  | [Restraint Hit Rate](/stats/Stat_174/) | 
-  | **175** | Restraint Resistance | Сопр. оцепенению | % | - |  | [Restraint Resistance](/stats/Stat_175/) | 
-  | **176** | Sacred WPN Repair Rate | Скор. ремонта ультрамеха | % | - |  | [Sacred WPN Repair Rate](/stats/Stat_176/) | 
+  | **170** | EMP Hit Rate | Шанс электрошока | % |  |  | [EMP Hit Rate](/stats/Stat_170/) | 
+  | **171** | EMP Resistance | Сопр. электрошоку | % |  |  | [EMP Resistance](/stats/Stat_171/) | 
+  | **172** | Hacking Hit Rate | Шанс взлома | % |  |  | [Hacking Hit Rate](/stats/Stat_172/) | 
+  | **173** | Hacking Resistance | Сопр. взлому | % |  |  | [Hacking Resistance](/stats/Stat_173/) | 
+  | **174** | Restraint Hit Rate | Шанс оцепенения | % |  |  | [Restraint Hit Rate](/stats/Stat_174/) | 
+  | **175** | Restraint Resistance | Сопр. оцепенению | % |  |  | [Restraint Resistance](/stats/Stat_175/) | 
+  | **176** | Sacred WPN Repair Rate | Скор. ремонта ультрамеха | % |  |  | [Sacred WPN Repair Rate](/stats/Stat_176/) | 
   | **177** | PVE DEF Pierce | Проб. защ. PvE |  | + |  | [PVE DEF Pierce](/stats/Stat_177/) | 
   | **178** | PVP DEF Pierce | Пробив. защиты PvP |  | + |  | [PVP DEF Pierce](/stats/Stat_178/) | 
   | **179** | Attack Mon's Weak | Атака по слабостям моб. |  | + |  | [Attack Mon's Weak](/stats/Stat_179/) | 
   | **180** | Extra Stagger Hit Rate | Шанс доп. сбивания | % | + |  | [Extra Stagger Hit Rate](/stats/Stat_180/) | 
   | **181** | H.Gravity Res | Сопр. гипергравитации |  | + |  | [H.Gravity Res](/stats/Stat_181/) | 
   | **182** | Fixed Min Damage | Мин. фикс. урон |  | + |  | [Fixed Min Damage](/stats/Stat_182/) | 
-  | **183** | Fixed PVE Evasion | Фикс. уклон. PvE | % | - |  | [Fixed PVE Evasion](/stats/Stat_183/) | 
+  | **183** | Fixed PVE Evasion | Фикс. уклон. PvE | % |  |  | [Fixed PVE Evasion](/stats/Stat_183/) | 
   | **184** | Faction Contribution Gain | Репутация фракции | % | + |  | [Faction Contribution Gain](/stats/Stat_184/) | 
   | **185** | PVP Damage Mitigation | Снижение урона в PvP |  | + |  | [PVP Damage Mitigation](/stats/Stat_185/) | 
-  | **186** | Minimum ACC Calibration | Мин. калибровка меткости |  | - |  | [Minimum ACC Calibration](/stats/Stat_186/) | 
+  | **186** | Minimum ACC Calibration | Мин. калибровка меткости |  |  |  | [Minimum ACC Calibration](/stats/Stat_186/) | 
   | **187** | Crimson Erosion Resistance | Сопр. Багровой Эрозии |  | + |  | [Crimson Erosion Resistance](/stats/Stat_187/) | 
   | **188** | Normal Attack Damage Boost | Обычная атака: Увеличение урона | % | + |  | [Normal Attack Damage Boost](/stats/Stat_188/) | 
-  | **189** | Normal Attack Damage Reduction | Обычная атака: Снижение урона | % | - |  | [Normal Attack Damage Reduction](/stats/Stat_189/) | 
+  | **189** | Normal Attack Damage Reduction | Обычная атака: Снижение урона | % |  |  | [Normal Attack Damage Reduction](/stats/Stat_189/) | 
   | **190** | Normal Attack Fixed Damage | Обычная атака: Истинный урон |  | + |  | [Normal Attack Fixed Damage](/stats/Stat_190/) | 
-  | **191** | Normal Attack Fixed Damage Resistance | Обычная атака: Устойчивость к истинному урону |  | - |  | [Normal Attack Fixed Damage Resistance](/stats/Stat_191/) | 
+  | **191** | Normal Attack Fixed Damage Resistance | Обычная атака: Устойчивость к истинному урону |  |  |  | [Normal Attack Fixed Damage Resistance](/stats/Stat_191/) | 
   | **192** | PVE ACC | PVE Меткость |  | + |  | [PVE ACC](/stats/Stat_192/) | 
-  | **193** | PVE ACC Boost | PVE Увеличение меткости | % | - |  | [PVE ACC Boost](/stats/Stat_193/) | 
+  | **193** | PVE ACC Boost | PVE Увеличение меткости | % |  |  | [PVE ACC Boost](/stats/Stat_193/) | 
   | **194** | PVP ACC | PvP Меткость |  | + |  | [PVP ACC](/stats/Stat_194/) | 
-  | **195** | PVP ACC Boost | PvP Увеличение меткости | % | - |  | [PVP ACC Boost](/stats/Stat_195/) | 
+  | **195** | PVP ACC Boost | PvP Увеличение меткости | % |  |  | [PVP ACC Boost](/stats/Stat_195/) | 
