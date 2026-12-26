@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: [WIS](/stats/Stat_5/)*1+[FP Regeneration](/stats/Stat_93/)
+
+RU: [Мудрость](/stats/Stat_5/)*1+[Реген. энергии](/stats/Stat_93/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

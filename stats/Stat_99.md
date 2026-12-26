@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: [AGI](/stats/Stat_6/)*2+[Max ATK Res](/stats/Stat_99/)
+
+RU: [Скор.](/stats/Stat_6/)*2+[Сопр. ульт.-атаке](/stats/Stat_99/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

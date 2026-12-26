@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: 10000+[Movement Speed](/stats/Stat_80/)
+
+RU: 10000+[Скорость передвижения](/stats/Stat_80/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

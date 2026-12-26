@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: ([Evasion](/stats/Stat_40/)/3)+[Fixed PVE Evasion](/stats/Stat_183/)
+
+RU: ([Уклонение](/stats/Stat_40/)/3)+[Фикс. уклон. PvE](/stats/Stat_183/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

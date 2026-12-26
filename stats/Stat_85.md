@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: [VIT](/stats/Stat_3/)*2+[HP Regeneration](/stats/Stat_85/)
+
+RU: [Стойк.](/stats/Stat_3/)*2+[Реген. здоровья](/stats/Stat_85/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

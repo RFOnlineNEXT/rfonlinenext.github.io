@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: [STR](/stats/Stat_1/)*1+[INT](/stats/Stat_4/)*1+[Max ATK HR](/stats/Stat_98/)
+
+RU: [Сила](/stats/Stat_1/)*1+[Интел.](/stats/Stat_4/)*1+[Меткость ульт.-атаки](/stats/Stat_98/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

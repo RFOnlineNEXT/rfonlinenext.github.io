@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: [STR](/stats/Stat_1/)*1+[Physical ATK](/stats/Stat_7/)
+
+RU: [Сила](/stats/Stat_1/)*1+[Физическая атака](/stats/Stat_7/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

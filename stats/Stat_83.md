@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: [VIT](/stats/Stat_3/)*1+[HP Inj. Recov](/stats/Stat_83/)
+
+RU: [Стойк.](/stats/Stat_3/)*1+[Восст. лек.](/stats/Stat_83/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

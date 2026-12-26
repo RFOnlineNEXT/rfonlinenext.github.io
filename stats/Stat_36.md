@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: [DEX](/stats/Stat_2/)*1+[DEF](/stats/Stat_36/)
+
+RU: [Ловк.](/stats/Stat_2/)*1+[Защита](/stats/Stat_36/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

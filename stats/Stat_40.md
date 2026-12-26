@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: [AGI](/stats/Stat_6/)*1+[Evasion](/stats/Stat_40/)
+
+RU: [Скор.](/stats/Stat_6/)*1+[Уклонение](/stats/Stat_40/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: ([VIT](/stats/Stat_3/)*5+[HP Inj. Count](/stats/Stat_144/))
+
+RU: ([Стойк.](/stats/Stat_3/)*5+[Кол-во лекарств](/stats/Stat_144/))
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

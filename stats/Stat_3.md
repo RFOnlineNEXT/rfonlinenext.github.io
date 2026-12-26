@@ -21,7 +21,7 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Related Stats/Зависящие статы
 
   |  Nr |  Stat/Стат  |
   |:----|:------------|
@@ -29,3 +29,12 @@ classes: wide
   | **2** | [HP Regeneration](/stats/Stat_85/) | 
   | **3** | [HP Inj. Recov](/stats/Stat_83/) | 
   | **4** | [HP Inj. Count](/stats/Stat_144/) | 
+
+## Dependent Stats/Влияет на статы
+
+  |  Nr |  Stat/Стат  |
+  |:----|:------------|
+  | **1** | [Crit Dmg Reduc](/stats/Stat_90/) | 
+  | **2** | [DEX](/stats/Stat_2/) | 
+  | **3** | [DEX](/stats/Stat_2/) | 
+  | **4** | [WIS](/stats/Stat_5/) | 

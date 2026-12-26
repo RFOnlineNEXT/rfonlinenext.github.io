@@ -21,10 +21,18 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Related Stats/Зависящие статы
 
   |  Nr |  Stat/Стат  |
   |:----|:------------|
   | **1** | [Physical ATK](/stats/Stat_7/) | 
   | **2** | [Physical ACC](/stats/Stat_9/) | 
   | **3** | [Max ATK HR](/stats/Stat_98/) | 
+
+## Dependent Stats/Влияет на статы
+
+  |  Nr |  Stat/Стат  |
+  |:----|:------------|
+  | **1** | [STR](/stats/Stat_1/) | 
+  | **2** | [STR](/stats/Stat_1/) | 
+  | **3** | [STR](/stats/Stat_1/) | 

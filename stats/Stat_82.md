@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: [WIS](/stats/Stat_5/)*10+[Cast Speed](/stats/Stat_82/)
+
+RU: [Мудрость](/stats/Stat_5/)*10+[Скорость навыков](/stats/Stat_82/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

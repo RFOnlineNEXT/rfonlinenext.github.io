@@ -21,6 +21,10 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

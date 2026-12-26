@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: [DEX](/stats/Stat_2/)*1+[Critical Hit Rate](/stats/Stat_41/)
+
+RU: [Ловк.](/stats/Stat_2/)*1+[Крит. шанс](/stats/Stat_41/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -

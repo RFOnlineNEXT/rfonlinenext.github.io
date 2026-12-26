@@ -25,6 +25,17 @@ classes: wide
 
 
 
-## Related Status/Связанные статы
+## Formula for stat/Формула расчёта стата
+
+EN: [AoE CD Reduc](/stats/Stat_56/)-[AoE CD Increase](/stats/Stat_57/)
+
+RU: [Ускор. перезар. (обл.)](/stats/Stat_56/)-[Увелич. перезар. (обл.)](/stats/Stat_57/)
+
+
+## Related Stats/Зависящие статы
+
+-
+
+## Dependent Stats/Влияет на статы
 
 -
