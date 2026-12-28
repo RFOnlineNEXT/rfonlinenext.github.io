@@ -33,7 +33,7 @@ classes: wide
 
 **Targetable/Таргетируемый**: +
 
-**Hittable/Доступный для удара**: true
+**Hittable/Доступный для удара**: +
 
 **Only for Quest/Только для квеста**: -
 
@@ -46,95 +46,99 @@ classes: wide
 
 ## Levels up costs and stats/Цена и бонусы за уровни
 
-  | Level | Stat1/Стат1 | Stat2/Стат2  | Stat3/Стат3  | Stat4/Стат4  |
-  |:------|:------------|:-------------|:-------------|:-------------|
-  | **1** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **2** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **3** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **4** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **5** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **6** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **7** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **8** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **9** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **10** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **11** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **12** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **13** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **14** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **15** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **16** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **17** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **18** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **19** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **20** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **21** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **22** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **23** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **24** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **25** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **26** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **27** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **28** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **29** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **30** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **31** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **32** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **33** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **34** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **35** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **36** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **37** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **38** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **39** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **40** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | 
-  | **41** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **42** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **43** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **44** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **45** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **46** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **47** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **48** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **49** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **50** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **51** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **52** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **53** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **54** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **55** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **56** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **57** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **58** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **59** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **60** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | 
-  | **61** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **62** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **63** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **64** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **65** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **66** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **67** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **68** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **69** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **70** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **71** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **72** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **73** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **74** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **75** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **76** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **77** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **78** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **79** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **80** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **81** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **82** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **83** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **84** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **85** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **86** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **87** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | 
-  | **88** | + **27** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | 
-  | **89** | + **27** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | 
-  | **90** | + **27** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | 
+Notes: 1-4 Stats are "Sacred Weapon stats", 1-4 Add stats are "Owned effects".
+
+Upgrade materials: **Launcher Enhancement Node** OR **Arcane Node**
+
+  | Level | 1 Stat/Стат | 2 Stat/Стат  | 3 Stat/Стат  | 4 Stat/Стат  | 1 Add Stat | 2 Add Stat | 3 Add Stat | 4 Add Stat | Upgrade materials | Upgrade price |
+  |:------|:------------|:-------------|:-------------|:-------------|:-----------|:-----------|:-----------|:-----------|:------------------|:--------------|
+  | **1** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** ACC | + **2** DEF |  |  | 0 | 0 | 
+  | **2** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Evasion | + **2** Fix PVP Dmg Res |  |  | 400 | 100000 | 
+  | **3** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **10** Max FP | + **2** Critical Hit Rate |  |  | 400 | 100000 | 
+  | **4** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Crit Res | **0.5** % Pull Resistance |  |  | 400 | 100000 | 
+  | **5** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **20** Max HP | + **2** Fix PVP Dmg Res |  |  | 400 | 100000 | 
+  | **6** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** ATK | + **10** Max FP |  |  | 400 | 120000 | 
+  | **7** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** ACC | + **2** Fixed PVP Damage |  |  | 400 | 120000 | 
+  | **8** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **20** Max HP | **0.5** % Pull Hit Rate |  |  | 400 | 120000 | 
+  | **9** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Critical Hit Rate | + **2** Fix PVE Dmg Res |  |  | 400 | 120000 | 
+  | **10** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** DEF | + **10** Max FP |  |  | 400 | 120000 | 
+  | **11** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Crit Res | + **2** Evasion |  |  | 400 | 140000 | 
+  | **12** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **20** Max HP | **0.5** % Stun Resistance |  |  | 400 | 140000 | 
+  | **13** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | **0.5** % Knockback Resistance | + **2** Fixed PVP Damage |  |  | 400 | 140000 | 
+  | **14** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Crit Res | **0.5** % Knockback Hit Rate |  |  | 400 | 140000 | 
+  | **15** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** ATK | **0.5** % Knockdown Resistance |  |  | 400 | 140000 | 
+  | **16** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Crit Res | + **2** DEF |  |  | 480 | 160000 | 
+  | **17** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **20** Max HP | **0.5** % Bind Hit Rate |  |  | 480 | 160000 | 
+  | **18** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Crit Res | + **2** Fix PVP Dmg Res |  |  | 480 | 160000 | 
+  | **19** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** ACC | **0.5** % Pull Resistance |  |  | 480 | 160000 | 
+  | **20** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** HP Regeneration | + **2** Fixed PVP Damage |  |  | 480 | 160000 | 
+  | **21** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** DEF | **0.5** % Stun Resistance |  |  | 480 | 180000 | 
+  | **22** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **20** Max HP | + **2** Evasion |  |  | 480 | 180000 | 
+  | **23** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Crit Res | **0.5** % Bind Resistance |  |  | 480 | 180000 | 
+  | **24** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** HP Regeneration | + **10** Max FP |  |  | 480 | 180000 | 
+  | **25** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Evasion | + **20** Max HP |  |  | 480 | 180000 | 
+  | **26** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | **0.5** % Knockback Resistance | + **2** Fixed PVP Damage |  |  | 480 | 200000 | 
+  | **27** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** ATK | **0.5** % Pull Hit Rate |  |  | 480 | 200000 | 
+  | **28** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **10** Max FP | **0.5** % Knockdown Resistance |  |  | 480 | 200000 | 
+  | **29** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Evasion | + **2** Fix PVP Dmg Res |  |  | 480 | 200000 | 
+  | **30** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Critical Hit Rate | + **2** Fixed PVE Damage |  |  | 480 | 200000 | 
+  | **31** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** DEF | + **10** Max FP |  |  | 560 | 220000 | 
+  | **32** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Fix PVE Dmg Res | **0.5** % Pull Hit Rate |  |  | 560 | 220000 | 
+  | **33** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Crit Res | + **2** Fix PVE Dmg Res |  |  | 560 | 220000 | 
+  | **34** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** ATK | + **2** Fix PVP Dmg Res |  |  | 560 | 220000 | 
+  | **35** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **20** Max HP | **0.5** % Bind Resistance |  |  | 560 | 220000 | 
+  | **36** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** ATK | **0.5** % Bind Hit Rate |  |  | 560 | 240000 | 
+  | **37** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** ACC | + **2** Fixed PVP Damage |  |  | 560 | 240000 | 
+  | **38** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **20** Max HP | + **2** Fixed PVE Damage |  |  | 560 | 240000 | 
+  | **39** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Evasion | + **2** Critical Hit Rate |  |  | 560 | 240000 | 
+  | **40** | + **26** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Fix PVE Dmg Res | **0.5** % Stun Hit Rate |  |  | 560 | 240000 | 
+  | **41** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **20** Max HP | + **2** DEF |  |  | 560 | 260000 | 
+  | **42** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** HP Regeneration | **0.5** % Pull Hit Rate |  |  | 560 | 260000 | 
+  | **43** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **1** FP Regeneration | **0.5** % Knockback Hit Rate |  |  | 560 | 260000 | 
+  | **44** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** ATK | + **2** ACC |  |  | 560 | 260000 | 
+  | **45** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **10** Max FP | **0.5** % Stun Resistance |  |  | 560 | 260000 | 
+  | **46** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | **0.5** % Knockback Resistance | + **2** DEF |  |  | 640 | 280000 | 
+  | **47** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** ATK | **0.5** % Knockdown Hit Rate |  |  | 640 | 280000 | 
+  | **48** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **20** Max HP | **0.5** % Bind Resistance |  |  | 640 | 280000 | 
+  | **49** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** Critical Hit Damage | + **2** ATK |  |  | 640 | 280000 | 
+  | **50** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** DEF | **0.5** % Knockback Hit Rate |  |  | 640 | 280000 | 
+  | **51** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** DEF | + **2** Critical Hit Damage |  |  | 640 | 300000 | 
+  | **52** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** Critical Hit Rate | **0.5** % Stun Hit Rate |  |  | 640 | 300000 | 
+  | **53** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** ACC | + **1** FP Regeneration |  |  | 640 | 300000 | 
+  | **54** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** Evasion | **0.5** % Knockdown Hit Rate |  |  | 640 | 300000 | 
+  | **55** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** ATK | + **2** DEF |  |  | 640 | 300000 | 
+  | **56** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **20** Max HP | + **2** HP Regeneration |  |  | 640 | 320000 | 
+  | **57** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** Crit Res | **0.5** % Pull Resistance |  |  | 640 | 320000 | 
+  | **58** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** FP Regeneration | + **2** ACC |  |  | 640 | 320000 | 
+  | **59** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** ACC | **0.5** % Stun Resistance |  |  | 640 | 320000 | 
+  | **60** | + **26** Max HP | + **2** ATK | + **2** DEF | + **1** ACC | + **2** DEF | + **2** Critical Hit Rate |  |  | 640 | 320000 | 
+  | **61** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** HP Regeneration | + **10** Max FP |  |  | 720 | 340000 | 
+  | **62** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF | + **2** Fixed PVE Damage |  |  | 720 | 340000 | 
+  | **63** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Crit Res | **0.5** % Knockdown Hit Rate |  |  | 720 | 340000 | 
+  | **64** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Critical Hit Rate | + **2** DEF |  |  | 720 | 340000 | 
+  | **65** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **20** Max HP | + **2** Evasion |  |  | 720 | 340000 | 
+  | **66** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | **0.5** % Knockback Resistance | + **2** Critical Hit Rate |  |  | 720 | 360000 | 
+  | **67** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Evasion | **0.5** % Bind Hit Rate |  |  | 720 | 360000 | 
+  | **68** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Crit Res | **0.5** % Knockdown Resistance |  |  | 720 | 360000 | 
+  | **69** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Fix PVE Dmg Res | + **2** ATK |  |  | 720 | 360000 | 
+  | **70** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF Pierce | + **2** Critical Hit Rate |  |  | 720 | 360000 | 
+  | **71** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **10** Max FP | **0.5** % Bind Resistance |  |  | 720 | 380000 | 
+  | **72** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **1** FP Regeneration | + **2** Evasion |  |  | 720 | 380000 | 
+  | **73** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** ACC | + **2** Fixed PVE Damage |  |  | 720 | 380000 | 
+  | **74** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** HP Regeneration | + **2** ACC |  |  | 720 | 380000 | 
+  | **75** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Critical Hit Rate | + **2** DEF Pierce |  |  | 720 | 380000 | 
+  | **76** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Crit Res | + **2** DEF |  |  | 800 | 400000 | 
+  | **77** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **20** Max HP | **0.5** % Knockdown Hit Rate |  |  | 800 | 400000 | 
+  | **78** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Critical Hit Damage | **0.5** % Stun Hit Rate |  |  | 800 | 400000 | 
+  | **79** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **20** Max HP | + **10** Max FP |  |  | 800 | 400000 | 
+  | **80** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF Pierce | + **2** ACC |  |  | 800 | 400000 | 
+  | **81** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** ATK | + **2** Fixed PVE Damage |  |  | 800 | 420000 | 
+  | **82** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF Pierce | + **2** Evasion |  |  | 800 | 420000 | 
+  | **83** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **10** Max FP | **0.5** % Knockback Hit Rate |  |  | 800 | 420000 | 
+  | **84** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Critical Hit Damage | **0.5** % Knockdown Resistance |  |  | 800 | 420000 | 
+  | **85** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF | + **2** ATK |  |  | 800 | 420000 | 
+  | **86** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Critical Hit Rate | **0.5** % Stun Hit Rate |  |  | 800 | 440000 | 
+  | **87** | + **27** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Critical Hit Damage | + **20** Max HP |  |  | 800 | 440000 | 
+  | **88** | + **27** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** ATK | **0.5** % Pull Resistance |  |  | 800 | 440000 | 
+  | **89** | + **27** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **1** FP Regeneration | + **2** HP Regeneration |  |  | 800 | 440000 | 
+  | **90** | + **27** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **10** Max FP | **0.5** % Bind Hit Rate |  |  | 800 | 440000 | 

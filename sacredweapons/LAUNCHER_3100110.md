@@ -33,7 +33,7 @@ classes: wide
 
 **Targetable/Таргетируемый**: +
 
-**Hittable/Доступный для удара**: true
+**Hittable/Доступный для удара**: +
 
 **Only for Quest/Только для квеста**: -
 
@@ -46,6 +46,8 @@ classes: wide
 
 ## Levels up costs and stats/Цена и бонусы за уровни
 
-  | Level | Stat1/Стат1 | Stat2/Стат2  | Stat3/Стат3  | Stat4/Стат4  |
-  |:------|:------------|:-------------|:-------------|:-------------|
-  | **120** | + **10010** Max HP | + **540** ATK | + **910** DEF | + **440** ACC | 
+Notes: 1-4 Stats are "Sacred Weapon stats", 1-4 Add stats are "Owned effects".
+
+  | Level | 1 Stat/Стат | 2 Stat/Стат  | 3 Stat/Стат  | 4 Stat/Стат  | 1 Add Stat | 2 Add Stat | 3 Add Stat | 4 Add Stat | Upgrade materials | Upgrade price |
+  |:------|:------------|:-------------|:-------------|:-------------|:-----------|:-----------|:-----------|:-----------|:------------------|:--------------|
+  | **120** | + **10010** Max HP | + **540** ATK | + **910** DEF | + **440** ACC |  |  |  |  | 0 | 0 | 
