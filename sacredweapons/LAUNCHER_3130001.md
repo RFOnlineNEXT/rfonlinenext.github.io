@@ -112,3 +112,17 @@ Upgrade materials: **Launcher Enhancement Node** OR **Arcane Node**
   | **58** | + **16** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **1** FP Regeneration |  |  |  | 215 | 128,000 | 
   | **59** | + **16** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **20** Max HP |  |  |  | 215 | 128,000 | 
   | **60** | + **16** Max HP | + **1** ATK | + **2** DEF | + **1** ACC | + **2** Evasion | + **2** Cut DEF |  |  | 215 | 128,000 | 
+
+
+## TOTAL Levels up costs and stats/Общая цена и бонусы за ВСЕ уровни
+
+All Upgrade materials/Всего материалов: **9,060 Launcher Enhancement Node** OR **Arcane Node**
+
+
+Total currency value/Общая сумма денег: **5,000,000**
+
+
+**Total "Sacred Weapon stats" bonus**:+ **54** ATK, + **82** DEF, + **931** Max HP, + **36** ACC
+
+**Total "Owned effects stats" bonus**:+ **13** ATK, + **11** DEF, + **160** Max HP, + **10** HP Regeneration, + **10** ACC, + **9** Evasion, + **60** Max FP, + **15** Cut DEF, + **15** Cut ATK, + **5** FP Regeneration
+

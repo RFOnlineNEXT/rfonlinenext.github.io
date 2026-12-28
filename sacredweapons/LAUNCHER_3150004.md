@@ -172,3 +172,17 @@ Upgrade materials: **Launcher Enhancement Node** OR **Arcane Node**
   | **118** | + **60** Max HP | + **5** ATK | + **7** DEF | + **3** ACC | + **3** DEF | + **5** Fix PVP Dmg Res |  |  | 8000 | 3,300,000 | 
   | **119** | + **60** Max HP | + **5** ATK | + **7** DEF | + **3** ACC | + **3** HP Inj. Recov | + **3** Weapon ATK |  |  | 8000 | 3,300,000 | 
   | **120** | + **60** Max HP | + **5** ATK | + **7** DEF | + **3** ACC | + **4** ACC | + **40** Max HP | + **3** HP Inj. Recov |  | 8000 | 3,300,000 | 
+
+
+## TOTAL Levels up costs and stats/Общая цена и бонусы за ВСЕ уровни
+
+All Upgrade materials/Всего материалов: **728,000 Launcher Enhancement Node** OR **Arcane Node**
+
+
+Total currency value/Общая сумма денег: **257,000,000**
+
+
+**Total "Sacred Weapon stats" bonus**:+ **460** ATK, + **635** DEF, + **7150** Max HP, + **320** ACC
+
+**Total "Owned effects stats" bonus**:+ **18** Impact DEF, + **18** Impact ATK, + **18** Cut DEF, + **18** Cut ATK, + **18** Pierce DEF, + **18** Pierce ATK, + **30** Fixed PVE Damage, + **27** HP Inj. Recov, + **30** Fix PVE Dmg Res, + **30** Fixed PVP Damage, + **30** Fix PVP Dmg Res, **3.0** % Crit Dmg Boost, **3.0** % Crit Dmg Reduc, + **20** Fix ST Dmg, + **12** FP Regeneration, + **15** Fix AoE Dmg, + **39** WPN ATK Res, + **20** Fix ST Skill Dmg Res, + **33** Weapon ATK, + **15** Fix AoE Skill Dmg Res, + **40** Max ATK HR, + **60** ATK, + **40** Max ATK Res, + **45** DEF, + **800** Max HP, + **40** ACC, + **45** Evasion, + **36** Critical Hit Rate, + **40** Crit Res, + **18** PVE DEF Pierce, + **18** PVP DEF Pierce
+

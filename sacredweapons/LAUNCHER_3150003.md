@@ -172,3 +172,17 @@ Upgrade materials: **Launcher Enhancement Node** OR **Arcane Node**
   | **118** | + **72** Max HP | + **5** ATK | + **7** DEF | + **3** ACC | + **3** DEF | **0.5** % Stun Hit Rate |  |  | 6000 | 2,410,000 | 
   | **119** | + **72** Max HP | + **5** ATK | + **7** DEF | + **3** ACC | + **3** ATK | + **3** DEF Pierce |  |  | 6000 | 2,410,000 | 
   | **120** | + **72** Max HP | + **5** ATK | + **7** DEF | + **3** ACC | + **3** ACC | + **30** Max HP | **0.5** % Pull Resistance |  | 6000 | 2,410,000 | 
+
+
+## TOTAL Levels up costs and stats/Общая цена и бонусы за ВСЕ уровни
+
+All Upgrade materials/Всего материалов: **546,000 Launcher Enhancement Node** OR **Arcane Node**
+
+
+Total currency value/Общая сумма денег: **191,800,000**
+
+
+**Total "Sacred Weapon stats" bonus**:+ **505** ATK, + **745** DEF, + **8610** Max HP, + **335** ACC
+
+**Total "Owned effects stats" bonus**:+ **45** Weapon ATK, + **21** Max ATK HR, + **60** ATK, + **21** Max ATK Res, + **45** DEF, **4.0** % Knockdown Resistance, + **450** Max HP, **3.0** % Pull Resistance, + **54** ACC, + **51** Evasion, + **39** Critical Hit Rate, + **75** Crit Res, + **39** DEF Pierce, **4.5** % Bind Hit Rate, **4.0** % Stun Hit Rate, **4.0** % Knockdown Hit Rate, **3.0** % Crit Dmg Boost, **3.0** % Pull Hit Rate, **3.0** % Crit Dmg Reduc, + **165** Max FP, **4.0** % Bind Resistance, **4.0** % Stun Resistance, + **45** WPN ATK Res
+

@@ -172,3 +172,17 @@ Upgrade materials: **Launcher Enhancement Node** OR **Arcane Node**
   | **118** | + **76** Max HP | + **5** ATK | + **7** DEF | + **4** ACC | + **3** DEF Pierce | + **3** Fix Dmg Res |  |  | 8000 | 3,300,000 | 
   | **119** | + **76** Max HP | + **5** ATK | + **7** DEF | + **4** ACC | + **3** ACC | + **60** Max HP |  |  | 8000 | 3,300,000 | 
   | **120** | + **76** Max HP | + **5** ATK | + **7** DEF | + **4** ACC | + **3** DEF | + **3** Fixed Damage | **0.5** % Debuff Resistance |  | 8000 | 3,300,000 | 
+
+
+## TOTAL Levels up costs and stats/Общая цена и бонусы за ВСЕ уровни
+
+All Upgrade materials/Всего материалов: **728,000 Launcher Enhancement Node** OR **Arcane Node**
+
+
+Total currency value/Общая сумма денег: **257,000,000**
+
+
+**Total "Sacred Weapon stats" bonus**:+ **515** ATK, + **760** DEF, + **9010** Max HP, + **415** ACC
+
+**Total "Owned effects stats" bonus**:+ **72** Max ATK HR, **3.0** % Debuff Hit Rate, + **72** Max ATK Res, + **60** ATK, **3.0** % Debuff Resistance, + **60** DEF, + **2100** Max HP, + **48** ACC, + **54** Fixed Damage, + **48** Evasion, + **36** Critical Hit Rate, + **57** Fix Dmg Res, + **36** Crit Res, + **36** DEF Pierce, **6.0** % Crit Dmg Reduc, + **36** WPN ATK Res
+

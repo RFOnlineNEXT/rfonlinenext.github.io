@@ -172,3 +172,17 @@ Upgrade materials: **Launcher Enhancement Node** OR **Arcane Node**
   | **118** | + **84** Max HP | + **5** ATK | + **8** DEF | + **5** ACC | + **3** DEF | + **4** Fixed Damage |  |  | 9360 | 3,960,000 | 
   | **119** | + **84** Max HP | + **5** ATK | + **8** DEF | + **5** ACC | + **3** Critical Hit Rate | + **12** HP Regeneration |  |  | 9360 | 3,960,000 | 
   | **120** | + **84** Max HP | + **5** ATK | + **8** DEF | + **20** Fix Dmg Res | + **3** WPN ATK Res | + **3** DEF | **0.5** % Debuff Hit Rate |  | 9360 | 3,960,000 | 
+
+
+## TOTAL Levels up costs and stats/Общая цена и бонусы за ВСЕ уровни
+
+All Upgrade materials/Всего материалов: **851,760 Launcher Enhancement Node** OR **Arcane Node**
+
+
+Total currency value/Общая сумма денег: **308,400,000**
+
+
+**Total "Sacred Weapon stats" bonus**:+ **540** ATK, + **910** DEF, + **10010** Max HP, + **440** ACC, + **300** Fix Dmg Res
+
+**Total "Owned effects stats" bonus**:+ **45** Weapon ATK, **3.0** % Debuff Hit Rate, + **51** ATK, **3.0** % Debuff Resistance, + **93** DEF, + **1280** Max HP, + **45** ACC, + **104** Fixed Damage, + **42** Evasion, + **104** Fix Dmg Res, + **45** Critical Hit Rate, + **51** Crit Res, + **48** DEF Pierce, + **18** PVE DEF Pierce, + **18** PVP DEF Pierce, + **180** HP Regeneration, + **51** WPN ATK Res
+

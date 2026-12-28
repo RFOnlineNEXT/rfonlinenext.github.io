@@ -172,3 +172,17 @@ Upgrade materials: **Launcher Enhancement Node** OR **Arcane Node**
   | **118** | + **71** Max HP | + **5** ATK | + **7** DEF | + **3** ACC | + **3** ACC | + **15** Max FP |  |  | 6000 | 2,410,000 | 
   | **119** | + **71** Max HP | + **5** ATK | + **7** DEF | + **3** ACC | + **3** Evasion | + **3** DEF Pierce |  |  | 6000 | 2,410,000 | 
   | **120** | + **71** Max HP | + **5** ATK | + **7** DEF | + **3** ACC | + **3** Weapon ATK | + **3** Fix Dmg Res | **0.5** % Taunt Resistance |  | 6000 | 2,410,000 | 
+
+
+## TOTAL Levels up costs and stats/Общая цена и бонусы за ВСЕ уровни
+
+All Upgrade materials/Всего материалов: **546,000 Launcher Enhancement Node** OR **Arcane Node**
+
+
+Total currency value/Общая сумма денег: **191,800,000**
+
+
+**Total "Sacred Weapon stats" bonus**:+ **495** ATK, + **732** DEF, + **8440** Max HP, + **330** ACC
+
+**Total "Owned effects stats" bonus**:+ **27** Weapon ATK, + **42** Max ATK HR, + **54** ATK, + **42** Max ATK Res, **5.5** % Knockback Resistance, + **45** DEF, + **510** Max HP, + **42** ACC, + **12** Fixed Damage, + **45** Evasion, + **39** Critical Hit Rate, + **12** Fix Dmg Res, + **33** DEF Pierce, + **39** Crit Res, **6.0** % Taunt Hit Rate, + **26** HP Regeneration, **4.5** % Knockback Hit Rate, **6.0** % Crit Dmg Reduc, + **225** Max FP, + **20** FP Regeneration, + **27** WPN ATK Res, **6.0** % Taunt Resistance
+
