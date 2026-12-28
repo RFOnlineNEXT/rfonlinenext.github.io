@@ -53,92 +53,92 @@ Upgrade materials: **Launcher Enhancement Node** OR **Arcane Node**
   | Level | 1 Stat/Стат | 2 Stat/Стат  | 3 Stat/Стат  | 4 Stat/Стат  | 1 Add Stat | 2 Add Stat | 3 Add Stat | 4 Add Stat | Upgrade materials | Upgrade price |
   |:------|:------------|:-------------|:-------------|:-------------|:-----------|:-----------|:-----------|:-----------|:------------------|:--------------|
   | **1** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Critical Hit Rate | + **2** WPN ATK Res |  |  | 0 | 0 | 
-  | **2** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Evasion | + **10** Max FP |  |  | 600 | 150000 | 
-  | **3** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF | + **1** FP Regeneration |  |  | 600 | 150000 | 
-  | **4** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF Pierce | + **2** ACC |  |  | 600 | 150000 | 
-  | **5** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Crit Res | + **2** Fix Dmg Res |  |  | 600 | 150000 | 
-  | **6** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **20** Max HP | + **2** Max ATK HR |  |  | 600 | 175000 | 
-  | **7** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** ATK | + **2** HP Regeneration |  |  | 600 | 175000 | 
-  | **8** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Evasion | + **2** Max ATK Res |  |  | 600 | 175000 | 
-  | **9** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **20** Max HP | + **2** Max ATK HR |  |  | 600 | 175000 | 
-  | **10** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF Pierce | + **10** Max FP |  |  | 600 | 175000 | 
-  | **11** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Fixed Damage | + **2** Fix PVP Dmg Res |  |  | 600 | 200000 | 
-  | **12** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Evasion | + **2** ACC |  |  | 600 | 200000 | 
-  | **13** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Weapon ATK | + **2** Fixed PVE Damage |  |  | 600 | 200000 | 
-  | **14** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** ATK | + **2** Crit Res |  |  | 600 | 200000 | 
-  | **15** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF | + **2** WPN ATK Res |  |  | 600 | 200000 | 
-  | **16** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** ACC | + **2** Max ATK Res |  |  | 720 | 225000 | 
-  | **17** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Evasion | + **1** FP Regeneration |  |  | 720 | 225000 | 
-  | **18** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **20** Max HP | + **2** Fix Dmg Res |  |  | 720 | 225000 | 
-  | **19** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF | + **2** Fixed PVE Damage |  |  | 720 | 225000 | 
-  | **20** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Critical Hit Rate | + **2** WPN ATK Res |  |  | 720 | 225000 | 
-  | **21** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** ATK | + **2** ACC |  |  | 720 | 250000 | 
-  | **22** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Evasion | + **2** Max ATK HR |  |  | 720 | 250000 | 
-  | **23** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** Fix PVP Dmg Res | + **10** Max FP |  |  | 720 | 250000 | 
-  | **24** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** Crit Res |  |  | 720 | 250000 | 
-  | **25** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** Weapon ATK | + **2** Max ATK Res |  |  | 720 | 250000 | 
-  | **26** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** Crit Res | + **2** WPN ATK Res |  |  | 720 | 275000 | 
-  | **27** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK Res | + **2** Max ATK HR |  |  | 720 | 275000 | 
-  | **28** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **20** Max HP | + **2** Fixed Damage |  |  | 720 | 275000 | 
-  | **29** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **2** Fix PVP Dmg Res |  |  | 720 | 275000 | 
-  | **30** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** DEF | + **2** Weapon ATK |  |  | 720 | 275000 | 
-  | **31** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Evasion | + **2** HP Regeneration |  |  | 840 | 300000 | 
-  | **32** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK HR | + **2** Fix Dmg Res |  |  | 840 | 300000 | 
-  | **33** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF Pierce | + **2** ACC |  |  | 840 | 300000 | 
-  | **34** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Evasion | + **2** Max ATK HR |  |  | 840 | 300000 | 
-  | **35** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ACC | + **1** FP Regeneration |  |  | 840 | 300000 | 
-  | **36** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Weapon ATK | + **2** Critical Hit Rate |  |  | 840 | 325000 | 
-  | **37** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Fixed PVP Damage | + **2** Fix Dmg Res |  |  | 840 | 325000 | 
-  | **38** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **2** Max ATK Res |  |  | 840 | 325000 | 
-  | **39** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK Res | + **2** Fixed Damage |  |  | 840 | 325000 | 
-  | **40** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ACC | + **10** Max FP |  |  | 840 | 325000 | 
-  | **41** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** ACC |  |  | 840 | 350000 | 
-  | **42** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** WPN ATK Res | + **2** Max ATK HR |  |  | 840 | 350000 | 
-  | **43** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK Res | + **2** DEF Pierce |  |  | 840 | 350000 | 
-  | **44** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Evasion | + **2** WPN ATK Res |  |  | 840 | 350000 | 
-  | **45** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **2** Fixed Damage |  |  | 840 | 350000 | 
-  | **46** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Crit Res | + **2** DEF Pierce |  |  | 960 | 375000 | 
-  | **47** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK HR | + **2** Fixed PVE Damage |  |  | 960 | 375000 | 
-  | **48** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **10** Max FP |  |  | 960 | 375000 | 
-  | **49** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ACC | + **2** WPN ATK Res |  |  | 960 | 375000 | 
-  | **50** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK Res | + **2** HP Regeneration |  |  | 960 | 375000 | 
-  | **51** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF | + **2** Max ATK Res |  |  | 960 | 400000 | 
-  | **52** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF Pierce | + **2** Fix Dmg Res |  |  | 960 | 400000 | 
-  | **53** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **20** Max HP | + **2** DEF Pierce |  |  | 960 | 400000 | 
-  | **54** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Crit Res | + **2** Weapon ATK |  |  | 960 | 400000 | 
-  | **55** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ACC | + **2** Max ATK Res |  |  | 960 | 400000 | 
-  | **56** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **10** Max FP |  |  | 960 | 425000 | 
-  | **57** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Evasion | + **2** Max ATK HR |  |  | 960 | 425000 | 
-  | **58** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** WPN ATK Res |  |  | 960 | 425000 | 
-  | **59** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ACC | + **2** ACC |  |  | 960 | 425000 | 
-  | **60** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** Max ATK Res |  |  | 960 | 425000 | 
-  | **61** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK Res | + **1** FP Regeneration |  |  | 1080 | 450000 | 
-  | **62** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF Pierce | + **2** Critical Hit Rate |  |  | 1080 | 450000 | 
-  | **63** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF | + **2** Fix Dmg Res |  |  | 1080 | 450000 | 
-  | **64** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK HR | + **2** Fix PVE Dmg Res |  |  | 1080 | 450000 | 
-  | **65** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **20** Max HP | + **2** WPN ATK Res |  |  | 1080 | 450000 | 
-  | **66** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Crit Res | + **2** Max ATK Res |  |  | 1080 | 475000 | 
-  | **67** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** Fixed Damage |  |  | 1080 | 475000 | 
-  | **68** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF | + **2** DEF Pierce |  |  | 1080 | 475000 | 
-  | **69** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **2** Max ATK HR |  |  | 1080 | 475000 | 
-  | **70** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Fixed PVP Damage | + **2** ACC |  |  | 1080 | 475000 | 
-  | **71** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Weapon ATK | + **2** Fix PVE Dmg Res |  |  | 1080 | 500000 | 
-  | **72** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Evasion | + **10** Max FP |  |  | 1080 | 500000 | 
-  | **73** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF | + **2** Max ATK Res |  |  | 1080 | 500000 | 
-  | **74** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF Pierce | + **2** WPN ATK Res |  |  | 1080 | 500000 | 
-  | **75** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK HR | + **1** FP Regeneration |  |  | 1080 | 500000 | 
-  | **76** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **20** Max HP | + **2** Crit Res |  |  | 1200 | 525000 | 
-  | **77** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **2** Fixed Damage |  |  | 1200 | 525000 | 
-  | **78** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Evasion | + **2** Crit Res |  |  | 1200 | 525000 | 
-  | **79** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF | + **2** HP Regeneration |  |  | 1200 | 525000 | 
-  | **80** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Crit Res | + **2** Fix PVE Dmg Res |  |  | 1200 | 525000 | 
-  | **81** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** Weapon ATK |  |  | 1200 | 550000 | 
-  | **82** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** ACC | + **10** Max FP |  |  | 1200 | 550000 | 
-  | **83** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** Max ATK Res |  |  | 1200 | 550000 | 
-  | **84** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** Evasion | + **2** Fix Dmg Res |  |  | 1200 | 550000 | 
-  | **85** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** ATK | + **2** Max ATK HR |  |  | 1200 | 550000 | 
-  | **86** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** Evasion | + **2** WPN ATK Res |  |  | 1200 | 575000 | 
-  | **87** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** Weapon ATK | + **2** ACC |  |  | 1200 | 575000 | 
-  | **88** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** DEF | + **2** HP Regeneration |  |  | 1200 | 575000 | 
-  | **89** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **20** Max HP | + **2** Fixed Damage |  |  | 1200 | 575000 | 
-  | **90** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** DEF Pierce | + **2** Fixed PVP Damage |  |  | 1200 | 575000 | 
+  | **2** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Evasion | + **10** Max FP |  |  | 600 | 150,000 | 
+  | **3** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF | + **1** FP Regeneration |  |  | 600 | 150,000 | 
+  | **4** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF Pierce | + **2** ACC |  |  | 600 | 150,000 | 
+  | **5** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Crit Res | + **2** Fix Dmg Res |  |  | 600 | 150,000 | 
+  | **6** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **20** Max HP | + **2** Max ATK HR |  |  | 600 | 175,000 | 
+  | **7** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** ATK | + **2** HP Regeneration |  |  | 600 | 175,000 | 
+  | **8** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Evasion | + **2** Max ATK Res |  |  | 600 | 175,000 | 
+  | **9** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **20** Max HP | + **2** Max ATK HR |  |  | 600 | 175,000 | 
+  | **10** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF Pierce | + **10** Max FP |  |  | 600 | 175,000 | 
+  | **11** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Fixed Damage | + **2** Fix PVP Dmg Res |  |  | 600 | 200,000 | 
+  | **12** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Evasion | + **2** ACC |  |  | 600 | 200,000 | 
+  | **13** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Weapon ATK | + **2** Fixed PVE Damage |  |  | 600 | 200,000 | 
+  | **14** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** ATK | + **2** Crit Res |  |  | 600 | 200,000 | 
+  | **15** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF | + **2** WPN ATK Res |  |  | 600 | 200,000 | 
+  | **16** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** ACC | + **2** Max ATK Res |  |  | 720 | 225,000 | 
+  | **17** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Evasion | + **1** FP Regeneration |  |  | 720 | 225,000 | 
+  | **18** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **20** Max HP | + **2** Fix Dmg Res |  |  | 720 | 225,000 | 
+  | **19** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** DEF | + **2** Fixed PVE Damage |  |  | 720 | 225,000 | 
+  | **20** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Critical Hit Rate | + **2** WPN ATK Res |  |  | 720 | 225,000 | 
+  | **21** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** ATK | + **2** ACC |  |  | 720 | 250,000 | 
+  | **22** | + **37** Max HP | + **2** ATK | + **3** DEF | + **1** ACC | + **2** Evasion | + **2** Max ATK HR |  |  | 720 | 250,000 | 
+  | **23** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** Fix PVP Dmg Res | + **10** Max FP |  |  | 720 | 250,000 | 
+  | **24** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** Crit Res |  |  | 720 | 250,000 | 
+  | **25** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** Weapon ATK | + **2** Max ATK Res |  |  | 720 | 250,000 | 
+  | **26** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** Crit Res | + **2** WPN ATK Res |  |  | 720 | 275,000 | 
+  | **27** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK Res | + **2** Max ATK HR |  |  | 720 | 275,000 | 
+  | **28** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **20** Max HP | + **2** Fixed Damage |  |  | 720 | 275,000 | 
+  | **29** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **2** Fix PVP Dmg Res |  |  | 720 | 275,000 | 
+  | **30** | + **37** Max HP | + **2** ATK | + **3** DEF | + **2** ACC | + **2** DEF | + **2** Weapon ATK |  |  | 720 | 275,000 | 
+  | **31** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Evasion | + **2** HP Regeneration |  |  | 840 | 300,000 | 
+  | **32** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK HR | + **2** Fix Dmg Res |  |  | 840 | 300,000 | 
+  | **33** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF Pierce | + **2** ACC |  |  | 840 | 300,000 | 
+  | **34** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Evasion | + **2** Max ATK HR |  |  | 840 | 300,000 | 
+  | **35** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ACC | + **1** FP Regeneration |  |  | 840 | 300,000 | 
+  | **36** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Weapon ATK | + **2** Critical Hit Rate |  |  | 840 | 325,000 | 
+  | **37** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Fixed PVP Damage | + **2** Fix Dmg Res |  |  | 840 | 325,000 | 
+  | **38** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **2** Max ATK Res |  |  | 840 | 325,000 | 
+  | **39** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK Res | + **2** Fixed Damage |  |  | 840 | 325,000 | 
+  | **40** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ACC | + **10** Max FP |  |  | 840 | 325,000 | 
+  | **41** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** ACC |  |  | 840 | 350,000 | 
+  | **42** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** WPN ATK Res | + **2** Max ATK HR |  |  | 840 | 350,000 | 
+  | **43** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK Res | + **2** DEF Pierce |  |  | 840 | 350,000 | 
+  | **44** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Evasion | + **2** WPN ATK Res |  |  | 840 | 350,000 | 
+  | **45** | + **37** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **2** Fixed Damage |  |  | 840 | 350,000 | 
+  | **46** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Crit Res | + **2** DEF Pierce |  |  | 960 | 375,000 | 
+  | **47** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK HR | + **2** Fixed PVE Damage |  |  | 960 | 375,000 | 
+  | **48** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **10** Max FP |  |  | 960 | 375,000 | 
+  | **49** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ACC | + **2** WPN ATK Res |  |  | 960 | 375,000 | 
+  | **50** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK Res | + **2** HP Regeneration |  |  | 960 | 375,000 | 
+  | **51** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF | + **2** Max ATK Res |  |  | 960 | 400,000 | 
+  | **52** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF Pierce | + **2** Fix Dmg Res |  |  | 960 | 400,000 | 
+  | **53** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **20** Max HP | + **2** DEF Pierce |  |  | 960 | 400,000 | 
+  | **54** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Crit Res | + **2** Weapon ATK |  |  | 960 | 400,000 | 
+  | **55** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ACC | + **2** Max ATK Res |  |  | 960 | 400,000 | 
+  | **56** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **10** Max FP |  |  | 960 | 425,000 | 
+  | **57** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Evasion | + **2** Max ATK HR |  |  | 960 | 425,000 | 
+  | **58** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** WPN ATK Res |  |  | 960 | 425,000 | 
+  | **59** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ACC | + **2** ACC |  |  | 960 | 425,000 | 
+  | **60** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** Max ATK Res |  |  | 960 | 425,000 | 
+  | **61** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK Res | + **1** FP Regeneration |  |  | 1080 | 450,000 | 
+  | **62** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF Pierce | + **2** Critical Hit Rate |  |  | 1080 | 450,000 | 
+  | **63** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF | + **2** Fix Dmg Res |  |  | 1080 | 450,000 | 
+  | **64** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK HR | + **2** Fix PVE Dmg Res |  |  | 1080 | 450,000 | 
+  | **65** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **20** Max HP | + **2** WPN ATK Res |  |  | 1080 | 450,000 | 
+  | **66** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Crit Res | + **2** Max ATK Res |  |  | 1080 | 475,000 | 
+  | **67** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** Fixed Damage |  |  | 1080 | 475,000 | 
+  | **68** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF | + **2** DEF Pierce |  |  | 1080 | 475,000 | 
+  | **69** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **2** Max ATK HR |  |  | 1080 | 475,000 | 
+  | **70** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Fixed PVP Damage | + **2** ACC |  |  | 1080 | 475,000 | 
+  | **71** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Weapon ATK | + **2** Fix PVE Dmg Res |  |  | 1080 | 500,000 | 
+  | **72** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Evasion | + **10** Max FP |  |  | 1080 | 500,000 | 
+  | **73** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF | + **2** Max ATK Res |  |  | 1080 | 500,000 | 
+  | **74** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF Pierce | + **2** WPN ATK Res |  |  | 1080 | 500,000 | 
+  | **75** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Max ATK HR | + **1** FP Regeneration |  |  | 1080 | 500,000 | 
+  | **76** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **20** Max HP | + **2** Crit Res |  |  | 1200 | 525,000 | 
+  | **77** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** ATK | + **2** Fixed Damage |  |  | 1200 | 525,000 | 
+  | **78** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Evasion | + **2** Crit Res |  |  | 1200 | 525,000 | 
+  | **79** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** DEF | + **2** HP Regeneration |  |  | 1200 | 525,000 | 
+  | **80** | + **38** Max HP | + **3** ATK | + **3** DEF | + **2** ACC | + **2** Crit Res | + **2** Fix PVE Dmg Res |  |  | 1200 | 525,000 | 
+  | **81** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** Weapon ATK |  |  | 1200 | 550,000 | 
+  | **82** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** ACC | + **10** Max FP |  |  | 1200 | 550,000 | 
+  | **83** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** Critical Hit Rate | + **2** Max ATK Res |  |  | 1200 | 550,000 | 
+  | **84** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** Evasion | + **2** Fix Dmg Res |  |  | 1200 | 550,000 | 
+  | **85** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** ATK | + **2** Max ATK HR |  |  | 1200 | 550,000 | 
+  | **86** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** Evasion | + **2** WPN ATK Res |  |  | 1200 | 575,000 | 
+  | **87** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** Weapon ATK | + **2** ACC |  |  | 1200 | 575,000 | 
+  | **88** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** DEF | + **2** HP Regeneration |  |  | 1200 | 575,000 | 
+  | **89** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **20** Max HP | + **2** Fixed Damage |  |  | 1200 | 575,000 | 
+  | **90** | + **38** Max HP | + **3** ATK | + **4** DEF | + **2** ACC | + **2** DEF Pierce | + **2** Fixed PVP Damage |  |  | 1200 | 575,000 | 
