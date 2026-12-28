@@ -1,0 +1,34 @@
+---
+title: "Rental Chiron Laser Cannon / Аренда: Лазерная пушка для Хирона"
+permalink: /sacredweapons/LAUNCHER_3100104/
+excerpt: "RF ONLINE NEXT LAUNCHER: Rental Chiron Laser Cannon / Аренда: Лазерная пушка для Хирона"
+ref: "LAUNCHER_3100104.md"
+last_modified_at: 2026-12-28
+locale: en
+toc: true
+classes: wide
+---
+
+## LAUNCHER Rental Chiron Laser Cannon
+
+**Name**: Rental Chiron Laser Cannon
+
+**Имя**: Аренда: Лазерная пушка для Хирона
+
+**Hidden/Скрытый**: -
+
+**Event/Эвентный**: -
+
+**Grade**: LEGENDARY
+**Attack Type/Тип аттаки**: PHYSICAL/Физическая
+**Attack Range/Радиус аттаки**: 2500.0
+**Body Radius/Ширина**: 400.0
+**Body Height/Высота**: 700.0
+**Basic Skill/Базовый скил**: 3110001 - TBD
+**Targetable/Таргетируемый **: +
+**Hittable/Доступный для удара**: true
+**Only for Quest/Только для квеста**: -
+**Quest Immortality/Неубиваемый в квесте**: -
+**Rental Min/Аренда мин**: 1440
+
+
