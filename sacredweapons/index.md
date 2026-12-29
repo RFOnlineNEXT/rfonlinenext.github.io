@@ -36,40 +36,40 @@ classes: wide
 
 ## List of Special MAU/Специальные МАУ
 
-  | Nr |   Icon  |   Name    |    Имя    | Grade | Hidden/Скрытый | Details/Подробнее   |
-  |:---|:-------:|:---------:|:----------|:------|:-----------|:-------------|
-  | **1** | ![Stinger](/img/mau_Stinger_p.webp) | Stinger | Стингер | EPIC |  | [Stinger](/sacredweapons/MAU_3000000/) | 
-  | **2** | ![Kraken](/img/mau_Thor_p.webp) | Kraken | Кракен | LEGENDARY |  | [Kraken](/sacredweapons/MAU_3000001/) | 
-  | **3** | ![Ares](/img/mau_Ares_p.webp) | Ares | Арес | EPIC |  | [Ares](/sacredweapons/MAU_3000002/) | 
-  | **4** | ![Banshee](/img/mau_Vanshee_p.webp) | Banshee | Банши | UNCOMMON |  | [Banshee](/sacredweapons/MAU_3000003/) | 
-  | **5** | ![Thor](/img/mau_Thor_p.webp) | Thor | Тор | LEGENDARY |  | [Thor](/sacredweapons/MAU_3000004/) | 
-  | **6** | ![Thor](/img/mau_Thor_p.webp) | Thor | Тор | LEGENDARY |  | [Thor](/sacredweapons/MAU_3000005/) | 
-  | **7** | ![Stinger](/img/mau_Stinger_p.webp) | Stinger | Стингер | EPIC |  | [Stinger](/sacredweapons/MAU_3000006/) | 
-  | **8** | ![GaoGaiGar](/img/MAU_Gaogaigar_p.webp) | GaoGaiGar | Гаогайгар | EPIC |  | [GaoGaiGar](/sacredweapons/MAU_3000007/) | 
-  | **9** | ![Wilhelm](/img/mau_Wilhelm_p.webp) | Wilhelm | Вильгельм | LEGENDARY |  | [Wilhelm](/sacredweapons/MAU_3000008/) | 
-  | **10** | ![Kraken](/img/mau_Kraken_p.webp) | Kraken | Кракен | LEGENDARY |  | [Kraken](/sacredweapons/MAU_3100006/) | 
-  | **11** | ![Hercules](/img/mau_Hercules_p.webp) | Hercules | Геркулес | LEGENDARY |  | [Hercules](/sacredweapons/MAU_3100007/) | 
-  | **12** | ![Tempest](/img/MAU_Tempest_p.webp) | Tempest | Буря | LEGENDARY |  | [Tempest](/sacredweapons/MAU_3100008/) | 
-  | **13** | ![Stinger](/img/mau_Stinger_p.webp) | Stinger | Стингер | EPIC |  | [Stinger](/sacredweapons/MAU_3100009/) | 
-  | **14** | ![Ares](/img/mau_Ares_p.webp) | Ares | Арес | EPIC |  | [Ares](/sacredweapons/MAU_3100010/) | 
-  | **15** | ![Pantera](/img/mau_Pantera_p.webp) | Pantera | Пантера | EPIC |  | [Pantera](/sacredweapons/MAU_3100011/) | 
-  | **16** | ![Argos](/img/mau_Argos_p.webp) | Argos | Аргос | RARE |  | [Argos](/sacredweapons/MAU_3100012/) | 
-  | **17** | ![Centurion](/img/mau_Centurion_p.webp) | Centurion | Центурион | RARE |  | [Centurion](/sacredweapons/MAU_3100013/) | 
-  | **18** | ![Kronos](/img/mau_Kronos_p.webp) | Kronos | Кронос | RARE |  | [Kronos](/sacredweapons/MAU_3100014/) | 
-  | **19** | ![Gryphon](/img/mau_Griffin_p.webp) | Gryphon | Грифон | UNCOMMON |  | [Gryphon](/sacredweapons/MAU_3100015/) | 
-  | **20** | ![Rental Hellfire](/img/mau_Hellfire_p.webp) | Rental Hellfire | Аренда: Хеллфайр | EPIC |  | [Rental Hellfire](/sacredweapons/MAU_3100016/) | 
-  | **21** | ![Rental Stinger](/img/mau_Stinger_p.webp) | Rental Stinger | Аренда: Стингер | EPIC |  | [Rental Stinger](/sacredweapons/MAU_3100017/) | 
-  | **22** | ![Rental Ares](/img/mau_Ares_p.webp) | Rental Ares | Аренда: Арес | EPIC |  | [Rental Ares](/sacredweapons/MAU_3100018/) | 
-  | **23** | ![Rental Pantera](/img/mau_Pantera_p.webp) | Rental Pantera | Аренда: Пантера | EPIC |  | [Rental Pantera](/sacredweapons/MAU_3100019/) | 
-  | **24** | ![Rental Kraken](/img/mau_Kraken_p.webp) | Rental Kraken | Аренда: Кракен | LEGENDARY |  | [Rental Kraken](/sacredweapons/MAU_3100020/) | 
-  | **25** | ![Rental Thor](/img/mau_Thor_p.webp) | Rental Thor | Аренда: Тор | LEGENDARY |  | [Rental Thor](/sacredweapons/MAU_3100021/) | 
-  | **26** | ![Rental Odin](/img/mau_Odin_p.webp) | Rental Odin | Аренда: Один | LEGENDARY |  | [Rental Odin](/sacredweapons/MAU_3100022/) | 
-  | **27** | ![Rental Hercules](/img/mau_Hercules_p.webp) | Rental Hercules | Аренда: Геркулес | LEGENDARY |  | [Rental Hercules](/sacredweapons/MAU_3100023/) | 
-  | **28** | ![Rental Wilhelm](/img/mau_Wilhelm_p.webp) | Rental Wilhelm | Аренда: Вильгельм | LEGENDARY |  | [Rental Wilhelm](/sacredweapons/MAU_3100024/) | 
-  | **29** | ![Rental Tempest](/img/MAU_Tempest_p.webp) | Rental Tempest | Аренда: Темпест | LEGENDARY |  | [Rental Tempest](/sacredweapons/MAU_3100025/) | 
-  | **30** | ![Rental Aegis](/img/MAU_Aegis_p.webp) | Rental Aegis | Аренда: Эгида | LEGENDARY |  | [Rental Aegis](/sacredweapons/MAU_3100026/) | 
-  | **31** | ![Rental Annihilator](/img/MAU_Annihilator_p.webp) | Rental Annihilator | Аренда: Аннигилятор | LEGENDARY |  | [Rental Annihilator](/sacredweapons/MAU_3100027/) | 
-  | **32** | ![Genesic GaoGaiGar](/img/MAU_G_Gaogaigar_p.webp) | Genesic GaoGaiGar | Генезисный Гаогайгар | LEGENDARY | + | [Genesic GaoGaiGar](/sacredweapons/MAU_3050009/) | 
+  | Nr |   Icon  |   Name    |    Имя    | Grade | Hidden/Скрытый | Quest/Квест | Details/Подробнее   |
+  |:---|:-------:|:---------:|:----------|:------|:-----------|:--------|:-----------|
+  | **1** | ![Stinger](/img/mau_Stinger_p.webp) | Stinger | Стингер | EPIC |  | + | [Stinger](/sacredweapons/MAU_3000000/) | 
+  | **2** | ![Kraken](/img/mau_Thor_p.webp) | Kraken | Кракен | LEGENDARY |  | + | [Kraken](/sacredweapons/MAU_3000001/) | 
+  | **3** | ![Ares](/img/mau_Ares_p.webp) | Ares | Арес | EPIC |  | + | [Ares](/sacredweapons/MAU_3000002/) | 
+  | **4** | ![Banshee](/img/mau_Vanshee_p.webp) | Banshee | Банши | UNCOMMON |  | + | [Banshee](/sacredweapons/MAU_3000003/) | 
+  | **5** | ![Thor](/img/mau_Thor_p.webp) | Thor | Тор | LEGENDARY |  | + | [Thor](/sacredweapons/MAU_3000004/) | 
+  | **6** | ![Thor](/img/mau_Thor_p.webp) | Thor | Тор | LEGENDARY |  | + | [Thor](/sacredweapons/MAU_3000005/) | 
+  | **7** | ![Stinger](/img/mau_Stinger_p.webp) | Stinger | Стингер | EPIC |  | + | [Stinger](/sacredweapons/MAU_3000006/) | 
+  | **8** | ![GaoGaiGar](/img/MAU_Gaogaigar_p.webp) | GaoGaiGar | Гаогайгар | EPIC |  | + | [GaoGaiGar](/sacredweapons/MAU_3000007/) | 
+  | **9** | ![Wilhelm](/img/mau_Wilhelm_p.webp) | Wilhelm | Вильгельм | LEGENDARY |  | + | [Wilhelm](/sacredweapons/MAU_3000008/) | 
+  | **10** | ![Kraken](/img/mau_Kraken_p.webp) | Kraken | Кракен | LEGENDARY |  | + | [Kraken](/sacredweapons/MAU_3100006/) | 
+  | **11** | ![Hercules](/img/mau_Hercules_p.webp) | Hercules | Геркулес | LEGENDARY |  | + | [Hercules](/sacredweapons/MAU_3100007/) | 
+  | **12** | ![Tempest](/img/MAU_Tempest_p.webp) | Tempest | Буря | LEGENDARY |  | + | [Tempest](/sacredweapons/MAU_3100008/) | 
+  | **13** | ![Stinger](/img/mau_Stinger_p.webp) | Stinger | Стингер | EPIC |  | + | [Stinger](/sacredweapons/MAU_3100009/) | 
+  | **14** | ![Ares](/img/mau_Ares_p.webp) | Ares | Арес | EPIC |  | + | [Ares](/sacredweapons/MAU_3100010/) | 
+  | **15** | ![Pantera](/img/mau_Pantera_p.webp) | Pantera | Пантера | EPIC |  | + | [Pantera](/sacredweapons/MAU_3100011/) | 
+  | **16** | ![Argos](/img/mau_Argos_p.webp) | Argos | Аргос | RARE |  | + | [Argos](/sacredweapons/MAU_3100012/) | 
+  | **17** | ![Centurion](/img/mau_Centurion_p.webp) | Centurion | Центурион | RARE |  | + | [Centurion](/sacredweapons/MAU_3100013/) | 
+  | **18** | ![Kronos](/img/mau_Kronos_p.webp) | Kronos | Кронос | RARE |  | + | [Kronos](/sacredweapons/MAU_3100014/) | 
+  | **19** | ![Gryphon](/img/mau_Griffin_p.webp) | Gryphon | Грифон | UNCOMMON |  | + | [Gryphon](/sacredweapons/MAU_3100015/) | 
+  | **20** | ![Rental Hellfire](/img/mau_Hellfire_p.webp) | Rental Hellfire | Аренда: Хеллфайр | EPIC |  |  | [Rental Hellfire](/sacredweapons/MAU_3100016/) | 
+  | **21** | ![Rental Stinger](/img/mau_Stinger_p.webp) | Rental Stinger | Аренда: Стингер | EPIC |  |  | [Rental Stinger](/sacredweapons/MAU_3100017/) | 
+  | **22** | ![Rental Ares](/img/mau_Ares_p.webp) | Rental Ares | Аренда: Арес | EPIC |  |  | [Rental Ares](/sacredweapons/MAU_3100018/) | 
+  | **23** | ![Rental Pantera](/img/mau_Pantera_p.webp) | Rental Pantera | Аренда: Пантера | EPIC |  |  | [Rental Pantera](/sacredweapons/MAU_3100019/) | 
+  | **24** | ![Rental Kraken](/img/mau_Kraken_p.webp) | Rental Kraken | Аренда: Кракен | LEGENDARY |  |  | [Rental Kraken](/sacredweapons/MAU_3100020/) | 
+  | **25** | ![Rental Thor](/img/mau_Thor_p.webp) | Rental Thor | Аренда: Тор | LEGENDARY |  |  | [Rental Thor](/sacredweapons/MAU_3100021/) | 
+  | **26** | ![Rental Odin](/img/mau_Odin_p.webp) | Rental Odin | Аренда: Один | LEGENDARY |  |  | [Rental Odin](/sacredweapons/MAU_3100022/) | 
+  | **27** | ![Rental Hercules](/img/mau_Hercules_p.webp) | Rental Hercules | Аренда: Геркулес | LEGENDARY |  |  | [Rental Hercules](/sacredweapons/MAU_3100023/) | 
+  | **28** | ![Rental Wilhelm](/img/mau_Wilhelm_p.webp) | Rental Wilhelm | Аренда: Вильгельм | LEGENDARY |  |  | [Rental Wilhelm](/sacredweapons/MAU_3100024/) | 
+  | **29** | ![Rental Tempest](/img/MAU_Tempest_p.webp) | Rental Tempest | Аренда: Темпест | LEGENDARY |  |  | [Rental Tempest](/sacredweapons/MAU_3100025/) | 
+  | **30** | ![Rental Aegis](/img/MAU_Aegis_p.webp) | Rental Aegis | Аренда: Эгида | LEGENDARY |  |  | [Rental Aegis](/sacredweapons/MAU_3100026/) | 
+  | **31** | ![Rental Annihilator](/img/MAU_Annihilator_p.webp) | Rental Annihilator | Аренда: Аннигилятор | LEGENDARY |  |  | [Rental Annihilator](/sacredweapons/MAU_3100027/) | 
+  | **32** | ![Genesic GaoGaiGar](/img/MAU_G_Gaogaigar_p.webp) | Genesic GaoGaiGar | Генезисный Гаогайгар | LEGENDARY | + |  | [Genesic GaoGaiGar](/sacredweapons/MAU_3050009/) | 
 
 
 ## List of Launchers/Пусковые установки
@@ -98,19 +98,19 @@ classes: wide
 
 ## List of Special Launchers/Специальные Пусковые установки
 
-  | Nr |   Icon  |   Name    |    Имя    | Grade |  Hidden/Скрытый | Details/Подробнее   |
-  |:---|:-------:|:---------:|:----------|:------|:-----------|:-------------|
-  | **1** | ![Rental Achilles Laser Cannon](/img/launcher_Achilles_LC_p.webp) | Rental Achilles Laser Cannon | Аренда: Лазерная пушка для Ахиллеса | EPIC |  | [Rental Achilles Laser Cannon](/sacredweapons/LAUNCHER_3100100/) | 
-  | **2** | ![Rental Achilles Inferno Cannon](/img/launcher_Achilles_IC_p.webp) | Rental Achilles Inferno Cannon | Аренда: Инфернальная пушка для Ахиллеса | EPIC |  | [Rental Achilles Inferno Cannon](/sacredweapons/LAUNCHER_3100101/) | 
-  | **3** | ![Rental Achilles Plasma Cannon](/img/launcher_Achilles_PC_p.webp) | Rental Achilles Plasma Cannon | Аренда: Плазменная пушка для Ахиллеса | EPIC |  | [Rental Achilles Plasma Cannon](/sacredweapons/LAUNCHER_3100102/) | 
-  | **4** | ![Rental Basilisk](/img/launcher_Basilisk_p.webp) | Rental Basilisk | Аренда: Базилист | EPIC |  | [Rental Basilisk](/sacredweapons/LAUNCHER_3100103/) | 
-  | **5** | ![Rental Chiron Laser Cannon](/img/launcher_Cheiron_LC_p.webp) | Rental Chiron Laser Cannon | Аренда: Лазерная пушка для Хирона | LEGENDARY |  | [Rental Chiron Laser Cannon](/sacredweapons/LAUNCHER_3100104/) | 
-  | **6** | ![Rental Chiron Inferno Cannon](/img/launcher_Cheiron_IC_p.webp) | Rental Chiron Inferno Cannon | Аренда: Инфернальная пушка для Хирона | LEGENDARY |  | [Rental Chiron Inferno Cannon](/sacredweapons/LAUNCHER_3100105/) | 
-  | **7** | ![Rental Chiron Plasma Cannon](/img/launcher_Cheiron_PC_p.webp) | Rental Chiron Plasma Cannon | Аренда: Плазменная пушка для Хирона | LEGENDARY |  | [Rental Chiron Plasma Cannon](/sacredweapons/LAUNCHER_3100106/) | 
-  | **8** | ![Rental Orthrus](/img/launcher_Orthros_p.webp) | Rental Orthrus | Аренда: Ортос | LEGENDARY |  | [Rental Orthrus](/sacredweapons/LAUNCHER_3100107/) | 
-  | **9** | ![Rental Typhon](/img/launcher_Typhon_p.webp) | Rental Typhon | Аренда: Тифон | LEGENDARY |  | [Rental Typhon](/sacredweapons/LAUNCHER_3100108/) | 
-  | **10** | ![Rental Mahakali](/img/launcher_Mahakali_p.webp) | Rental Mahakali | Аренда: Махакали | LEGENDARY |  | [Rental Mahakali](/sacredweapons/LAUNCHER_3100109/) | 
-  | **11** | ![Rental Lorelai](/img/launcher_Seiren_p.webp) | Rental Lorelai | Аренда: Лорелей | LEGENDARY |  | [Rental Lorelai](/sacredweapons/LAUNCHER_3100110/) | 
+  | Nr |   Icon  |   Name    |    Имя    | Grade |  Hidden/Скрытый | Quest/Квест |  Details/Подробнее   |
+  |:---|:-------:|:---------:|:----------|:------|:-----------|:---------|:-------|
+  | **1** | ![Rental Achilles Laser Cannon](/img/launcher_Achilles_LC_p.webp) | Rental Achilles Laser Cannon | Аренда: Лазерная пушка для Ахиллеса | EPIC |  |  | [Rental Achilles Laser Cannon](/sacredweapons/LAUNCHER_3100100/) | 
+  | **2** | ![Rental Achilles Inferno Cannon](/img/launcher_Achilles_IC_p.webp) | Rental Achilles Inferno Cannon | Аренда: Инфернальная пушка для Ахиллеса | EPIC |  |  | [Rental Achilles Inferno Cannon](/sacredweapons/LAUNCHER_3100101/) | 
+  | **3** | ![Rental Achilles Plasma Cannon](/img/launcher_Achilles_PC_p.webp) | Rental Achilles Plasma Cannon | Аренда: Плазменная пушка для Ахиллеса | EPIC |  |  | [Rental Achilles Plasma Cannon](/sacredweapons/LAUNCHER_3100102/) | 
+  | **4** | ![Rental Basilisk](/img/launcher_Basilisk_p.webp) | Rental Basilisk | Аренда: Базилист | EPIC |  |  | [Rental Basilisk](/sacredweapons/LAUNCHER_3100103/) | 
+  | **5** | ![Rental Chiron Laser Cannon](/img/launcher_Cheiron_LC_p.webp) | Rental Chiron Laser Cannon | Аренда: Лазерная пушка для Хирона | LEGENDARY |  |  | [Rental Chiron Laser Cannon](/sacredweapons/LAUNCHER_3100104/) | 
+  | **6** | ![Rental Chiron Inferno Cannon](/img/launcher_Cheiron_IC_p.webp) | Rental Chiron Inferno Cannon | Аренда: Инфернальная пушка для Хирона | LEGENDARY |  |  | [Rental Chiron Inferno Cannon](/sacredweapons/LAUNCHER_3100105/) | 
+  | **7** | ![Rental Chiron Plasma Cannon](/img/launcher_Cheiron_PC_p.webp) | Rental Chiron Plasma Cannon | Аренда: Плазменная пушка для Хирона | LEGENDARY |  |  | [Rental Chiron Plasma Cannon](/sacredweapons/LAUNCHER_3100106/) | 
+  | **8** | ![Rental Orthrus](/img/launcher_Orthros_p.webp) | Rental Orthrus | Аренда: Ортос | LEGENDARY |  |  | [Rental Orthrus](/sacredweapons/LAUNCHER_3100107/) | 
+  | **9** | ![Rental Typhon](/img/launcher_Typhon_p.webp) | Rental Typhon | Аренда: Тифон | LEGENDARY |  |  | [Rental Typhon](/sacredweapons/LAUNCHER_3100108/) | 
+  | **10** | ![Rental Mahakali](/img/launcher_Mahakali_p.webp) | Rental Mahakali | Аренда: Махакали | LEGENDARY |  |  | [Rental Mahakali](/sacredweapons/LAUNCHER_3100109/) | 
+  | **11** | ![Rental Lorelai](/img/launcher_Seiren_p.webp) | Rental Lorelai | Аренда: Лорелей | LEGENDARY |  |  | [Rental Lorelai](/sacredweapons/LAUNCHER_3100110/) | 
 
 
 ## List of Animus/Анимус
