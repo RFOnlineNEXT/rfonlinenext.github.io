@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Rental Chiron Laser Cannon](/img/launcher_Cheiron_LC.webp)
+
+
 ## LAUNCHER Rental Chiron Laser Cannon
 
 **Name**: Rental Chiron Laser Cannon

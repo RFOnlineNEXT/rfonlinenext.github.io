@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Kadmos Inferno Cannon](/img/launcher_Kadmos_IC.webp)
+
+
 ## LAUNCHER Kadmos Inferno Cannon
 
 **Name**: Kadmos Inferno Cannon

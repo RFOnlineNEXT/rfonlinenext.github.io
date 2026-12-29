@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Rental Chiron Inferno Cannon](/img/launcher_Cheiron_IC.webp)
+
+
 ## LAUNCHER Rental Chiron Inferno Cannon
 
 **Name**: Rental Chiron Inferno Cannon

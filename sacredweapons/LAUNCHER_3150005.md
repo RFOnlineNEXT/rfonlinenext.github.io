@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Typhon](/img/launcher_Typhon.webp)
+
+
 ## LAUNCHER Typhon
 
 **Name**: Typhon

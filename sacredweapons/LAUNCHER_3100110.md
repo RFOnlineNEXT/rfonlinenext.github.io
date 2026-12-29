@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Rental Lorelai](/img/launcher_Seiren.webp)
+
+
 ## LAUNCHER Rental Lorelai
 
 **Name**: Rental Lorelai

@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Achilles Plasma Cannon](/img/launcher_Achilles_PC.webp)
+
+
 ## LAUNCHER Achilles Plasma Cannon
 
 **Name**: Achilles Plasma Cannon

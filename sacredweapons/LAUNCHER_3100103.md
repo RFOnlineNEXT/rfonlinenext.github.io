@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Rental Basilisk](/img/launcher_Basilisk.webp)
+
+
 ## LAUNCHER Rental Basilisk
 
 **Name**: Rental Basilisk

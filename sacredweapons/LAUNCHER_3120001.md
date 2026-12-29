@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Kadmos Laser Cannon](/img/launcher_Kadmos_LC.webp)
+
+
 ## LAUNCHER Kadmos Laser Cannon
 
 **Name**: Kadmos Laser Cannon

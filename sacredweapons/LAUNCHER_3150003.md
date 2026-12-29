@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Chiron Plasma Cannon](/img/launcher_Cheiron_PC.webp)
+
+
 ## LAUNCHER Chiron Plasma Cannon
 
 **Name**: Chiron Plasma Cannon

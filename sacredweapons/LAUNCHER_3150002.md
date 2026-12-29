@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Chiron Inferno Cannon](/img/launcher_Cheiron_IC.webp)
+
+
 ## LAUNCHER Chiron Inferno Cannon
 
 **Name**: Chiron Inferno Cannon

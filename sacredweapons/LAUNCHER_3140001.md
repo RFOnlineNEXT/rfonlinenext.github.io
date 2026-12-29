@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Achilles Laser Cannon](/img/launcher_Achilles_LC.webp)
+
+
 ## LAUNCHER Achilles Laser Cannon
 
 **Name**: Achilles Laser Cannon

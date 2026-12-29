@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Hector Laser Cannon](/img/launcher_Hector_LC.webp)
+
+
 ## LAUNCHER Hector Laser Cannon
 
 **Name**: Hector Laser Cannon

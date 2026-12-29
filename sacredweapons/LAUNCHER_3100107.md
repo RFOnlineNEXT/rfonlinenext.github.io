@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Rental Orthrus](/img/launcher_Orthros.webp)
+
+
 ## LAUNCHER Rental Orthrus
 
 **Name**: Rental Orthrus

@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Rental Mahakali](/img/launcher_Mahakali.webp)
+
+
 ## LAUNCHER Rental Mahakali
 
 **Name**: Rental Mahakali

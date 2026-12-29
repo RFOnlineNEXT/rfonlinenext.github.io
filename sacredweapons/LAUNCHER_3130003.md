@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Hector Plasma Cannon](/img/launcher_Hector_PC.webp)
+
+
 ## LAUNCHER Hector Plasma Cannon
 
 **Name**: Hector Plasma Cannon

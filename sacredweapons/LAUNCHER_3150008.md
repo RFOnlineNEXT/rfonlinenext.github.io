@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Terramote](/img/launcher_Terramote.webp)
+
+
 ## LAUNCHER Terramote
 
 **Name**: Terramote

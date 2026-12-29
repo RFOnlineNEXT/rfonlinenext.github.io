@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Rental Achilles Inferno Cannon](/img/launcher_Achilles_IC.webp)
+
+
 ## LAUNCHER Rental Achilles Inferno Cannon
 
 **Name**: Rental Achilles Inferno Cannon

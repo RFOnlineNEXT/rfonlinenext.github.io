@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Basilisk](/img/launcher_Basilisk.webp)
+
+
 ## LAUNCHER Basilisk
 
 **Name**: Basilisk

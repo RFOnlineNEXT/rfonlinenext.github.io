@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Chiron Laser Cannon](/img/launcher_Cheiron_LC.webp)
+
+
 ## LAUNCHER Chiron Laser Cannon
 
 **Name**: Chiron Laser Cannon

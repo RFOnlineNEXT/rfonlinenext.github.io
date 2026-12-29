@@ -9,6 +9,10 @@ toc: true
 classes: wide
 ---
 
+
+![Rental Typhon](/img/launcher_Typhon.webp)
+
+
 ## LAUNCHER Rental Typhon
 
 **Name**: Rental Typhon
